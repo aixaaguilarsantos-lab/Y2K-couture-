@@ -1,0 +1,3277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ Y2K COUTURE STUDIO ✨ - Juego de Patronaje y Pasarela 2000</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* ==========================================================================
+           1. ESTÉTICA VINTAGE AÑOS 2000 (Y2K / WINAMP / AQUA GLOSSY)
+           ========================================================================== */
+        :root {
+            --pink-hot: #ff4fa3;
+            --pink-deep: #d81b7a;
+            --blue-electric: #3a7afe;
+            --lilac-cyber: #a56eff;
+            --lime-y2k: #b8ff3b;
+            --purple-dark: #22063d;
+            --window-bg: #f6edff;
+        }
+
+        * {
+            box-sizing: border-box;
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Fredoka', 'Trebuchet MS', sans-serif;
+            background-color: #18042c;
+            background-image:
+                radial-gradient(circle at 12% 14%, rgba(255, 79, 163, 0.36), transparent 42%),
+                radial-gradient(circle at 88% 84%, rgba(58, 122, 254, 0.36), transparent 44%),
+                linear-gradient(rgba(165, 110, 255, 0.14) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(165, 110, 255, 0.14) 1px, transparent 1px);
+            background-size: 100% 100%, 100% 100%, 26px 26px, 26px 26px;
+            color: var(--purple-dark);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        .retro-font {
+            font-family: 'Silkscreen', 'Courier New', monospace;
+        }
+
+        .bg-sparkle {
+            position: fixed;
+            pointer-events: none;
+            z-index: 0;
+            font-size: 20px;
+            animation: floatY2K 4.4s infinite ease-in-out;
+        }
+        @keyframes floatY2K {
+            0%, 100% { transform: translateY(0) rotate(0deg) scale(1); opacity: 0.65; }
+            50% { transform: translateY(-13px) rotate(14deg) scale(1.22); opacity: 1; }
+        }
+
+        /* ==========================================================================
+           2. CABECERA PRINCIPAL Y BOTONES BISELADOS Y2K
+           ========================================================================== */
+        .y2k-header {
+            width: 96%;
+            max-width: 1380px;
+            margin: 12px auto 8px;
+            background: linear-gradient(180deg, #ff8ac4 0%, #ff4fa3 48%, #d81b7a 52%, #ff6eb6 100%);
+            border: 3px solid #ffffff;
+            border-radius: 22px;
+            box-shadow: 0 6px 0 #3c096c, 0 10px 24px rgba(255, 79, 163, 0.45), inset 0 2px 5px rgba(255,255,255,0.85);
+            padding: 10px 18px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            z-index: 10;
+        }
+
+        .brand-box {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .brand-emblem {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #3a7afe, #a56eff);
+            border: 2.5px solid #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            box-shadow: 0 3px 0 #22063d, inset 0 2px 4px #ffffff;
+            animation: wobble 5.5s infinite ease-in-out;
+        }
+        @keyframes wobble {
+            0%, 100% { transform: rotate(-6deg); }
+            50% { transform: rotate(6deg); }
+        }
+
+        .brand-title {
+            margin: 0;
+            font-size: clamp(1.25rem, 2.5vw, 1.9rem);
+            font-weight: 700;
+            color: #ffffff;
+            letter-spacing: 0.6px;
+            text-shadow: 2px 2px 0 #3c096c, -1px -1px 0 #3c096c, 0 0 12px #b8ff3b;
+            line-height: 1.05;
+        }
+
+        .brand-sub {
+            font-size: 0.72rem;
+            color: #b8ff3b;
+            text-shadow: 1px 1px 0 #22063d;
+            display: block;
+            margin-top: 3px;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .y2k-btn {
+            font-family: 'Fredoka', sans-serif;
+            font-weight: 700;
+            font-size: 0.88rem;
+            padding: 8px 15px;
+            border-radius: 999px;
+            border: 2.5px solid #ffffff;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            box-shadow: 0 4px 0 #3c096c, inset 0 2px 4px rgba(255,255,255,0.9);
+            transition: transform 0.1s, filter 0.15s;
+        }
+        .y2k-btn:hover:not(:disabled) {
+            transform: translateY(-2px);
+            filter: brightness(1.07);
+        }
+        .y2k-btn:active:not(:disabled) {
+            transform: translateY(2px);
+            box-shadow: 0 1px 0 #3c096c, inset 0 2px 4px rgba(255,255,255,0.9);
+        }
+        .y2k-btn:disabled {
+            opacity: 0.52;
+            cursor: not-allowed;
+            filter: grayscale(0.5);
+        }
+
+        .btn-silver {
+            background: linear-gradient(180deg, #ffffff 0%, #dce4ef 50%, #b1bfd1 52%, #e8eff8 100%);
+            color: #22063d;
+        }
+        .btn-pink {
+            background: linear-gradient(180deg, #ff99cc 0%, #ff4fa3 50%, #d81b7a 52%, #ff73b8 100%);
+            color: #ffffff;
+            text-shadow: 1px 1px 0 #3c096c;
+        }
+        .btn-blue {
+            background: linear-gradient(180deg, #8cb4ff 0%, #3a7afe 50%, #1d56d8 52%, #6396ff 100%);
+            color: #ffffff;
+            text-shadow: 1px 1px 0 #0a1f5c;
+        }
+        .btn-lime {
+            background: linear-gradient(180deg, #e5ffad 0%, #b8ff3b 50%, #8ed117 52%, #ccff66 100%);
+            color: #1f003d;
+        }
+        .btn-runway {
+            background: linear-gradient(180deg, #ffe875 0%, #ff9f1c 48%, #d96b00 52%, #ffbf69 100%);
+            color: #22063d;
+            font-size: 0.94rem;
+            padding: 9px 17px;
+            animation: runwayPulse 1.8s infinite;
+        }
+        @keyframes runwayPulse {
+            0%, 100% { box-shadow: 0 4px 0 #3c096c, 0 0 8px #b8ff3b; }
+            50% { box-shadow: 0 4px 0 #3c096c, 0 0 20px #ff4fa3, 0 0 28px #b8ff3b; }
+        }
+
+        /* ==========================================================================
+           3. BARRA DE 4 ETAPAS Y GESTOR DE COLECCIÓN
+           ========================================================================== */
+        .top-dashboard {
+            width: 96%;
+            max-width: 1380px;
+            display: grid;
+            grid-template-columns: 1.55fr 1fr;
+            gap: 12px;
+            margin-bottom: 12px;
+            z-index: 10;
+        }
+        @media (max-width: 980px) {
+            .top-dashboard { grid-template-columns: 1fr; }
+        }
+
+        .dash-card {
+            background: linear-gradient(180deg, #ffffff 0%, #ede0ff 100%);
+            border: 3px solid #ff4fa3;
+            border-radius: 18px;
+            padding: 10px 14px;
+            box-shadow: 0 5px 0 #3c096c, inset 0 0 0 2px #ffffff;
+        }
+
+        .dash-header {
+            font-size: 0.75rem;
+            color: #5a189a;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+
+        .steps-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 7px;
+        }
+        @media (max-width: 640px) {
+            .steps-row { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        .step-pill {
+            background: #e6d0ff;
+            border: 2px solid #a56eff;
+            border-radius: 12px;
+            padding: 7px 6px;
+            text-align: center;
+            cursor: pointer;
+            transition: 0.15s;
+        }
+        .step-pill.active {
+            background: linear-gradient(180deg, #ff7ab9, #ff4fa3);
+            border-color: #ffffff;
+            color: #ffffff;
+            box-shadow: 0 3px 0 #3c096c, 0 0 10px rgba(255, 79, 163, 0.55);
+            transform: translateY(-2px);
+        }
+        .step-pill.done {
+            background: linear-gradient(180deg, #9ec0ff, #3a7afe);
+            border-color: #ffffff;
+            color: #ffffff;
+        }
+        .step-pill small {
+            display: block;
+            font-size: 0.64rem;
+            font-weight: 700;
+        }
+        .step-pill strong {
+            display: block;
+            font-size: 0.84rem;
+        }
+
+        .looks-row {
+            display: flex;
+            gap: 7px;
+            flex-wrap: wrap;
+        }
+
+        .look-slot {
+            flex: 1;
+            min-width: 78px;
+            background: #f5eaff;
+            border: 2px dashed #a56eff;
+            border-radius: 12px;
+            padding: 6px 5px;
+            text-align: center;
+            cursor: pointer;
+            transition: 0.15s;
+        }
+        .look-slot.active {
+            border-style: solid;
+            border-color: #ff4fa3;
+            background: #ffe3f1;
+            box-shadow: 0 0 0 2.5px #b8ff3b;
+        }
+        .look-slot.saved {
+            border-style: solid;
+            border-color: #3a7afe;
+            background: linear-gradient(180deg, #e3eeff, #c9deff);
+        }
+        .look-slot-num {
+            font-size: 0.7rem;
+            font-weight: 700;
+            display: block;
+            color: #22063d;
+        }
+        .look-slot-tag {
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: #ff4fa3;
+        }
+        .look-slot-mini {
+            font-size: 0.66rem;
+            color: #4a148c;
+            display: block;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            margin-top: 2px;
+        }
+
+        /* ==========================================================================
+           4. ESPACIO DE TRABAJO DE 3 VENTANAS RETRO
+           ========================================================================== */
+        .workspace-grid {
+            width: 96%;
+            max-width: 1380px;
+            display: grid;
+            grid-template-columns: 1.22fr 0.92fr 1.08fr;
+            gap: 14px;
+            margin-bottom: 24px;
+            z-index: 10;
+        }
+        @media (max-width: 1140px) {
+            .workspace-grid { grid-template-columns: 1fr 1fr; }
+            .mannequin-col { grid-column: span 2; order: -1; }
+        }
+        @media (max-width: 720px) {
+            .workspace-grid { grid-template-columns: 1fr; }
+            .mannequin-col { grid-column: span 1; }
+        }
+
+        .y2k-window {
+            background: var(--window-bg);
+            border: 3px solid #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 8px 0 #3c096c, 0 14px 26px rgba(0,0,0,0.45);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .win-bar {
+            background: linear-gradient(90deg, #a56eff 0%, #ff4fa3 52%, #3a7afe 100%);
+            padding: 8px 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 3px solid #ffffff;
+        }
+
+        .win-title {
+            font-size: 0.76rem;
+            color: #ffffff;
+            text-shadow: 1px 1px 0 #22063d;
+        }
+
+        .win-dots {
+            display: flex;
+            gap: 5px;
+        }
+        .win-dots span {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            border: 1.5px solid #22063d;
+            background: #b8ff3b;
+        }
+        .win-dots span:nth-child(2) { background: #3a7afe; }
+        .win-dots span:nth-child(3) { background: #ff4fa3; }
+
+        .win-body {
+            padding: 13px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        /* ==========================================================================
+           5. CONTROLES DE ETAPA 1, 2, 3 Y 4
+           ========================================================================== */
+        .tabs-row {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+
+        .sub-tab {
+            flex: 1;
+            min-width: 78px;
+            padding: 7px 7px;
+            border-radius: 12px;
+            border: 2px solid #a56eff;
+            background: #e6d0ff;
+            font-family: 'Fredoka', sans-serif;
+            font-weight: 700;
+            font-size: 0.8rem;
+            color: #22063d;
+            cursor: pointer;
+            text-align: center;
+            transition: 0.15s;
+        }
+        .sub-tab.active {
+            background: #ff4fa3;
+            color: #ffffff;
+            border-color: #ffffff;
+            box-shadow: 0 3px 0 #3c096c;
+        }
+
+        .scroll-panel {
+            max-height: 465px;
+            overflow-y: auto;
+            padding-right: 4px;
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+        }
+        .scroll-panel::-webkit-scrollbar { width: 9px; }
+        .scroll-panel::-webkit-scrollbar-track { background: #e2c6ff; border-radius: 10px; }
+        .scroll-panel::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #ff4fa3, #a56eff); border-radius: 10px; border: 2px solid #fff; }
+
+        .box-section {
+            background: #ffffff;
+            border: 2px solid #a56eff;
+            border-radius: 14px;
+            padding: 9px 11px;
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+        }
+
+        .section-label {
+            font-size: 0.72rem;
+            color: #5a189a;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .gender-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+        }
+
+        .gender-card {
+            background: #f5eaff;
+            border: 2.5px solid #a56eff;
+            border-radius: 13px;
+            padding: 8px;
+            text-align: center;
+            cursor: pointer;
+            font-weight: 700;
+            transition: 0.14s;
+        }
+        .gender-card.selected {
+            background: linear-gradient(180deg, #ffe3f1, #ffc2df);
+            border-color: #ff4fa3;
+            box-shadow: 0 0 0 3px #b8ff3b;
+        }
+
+        .hair-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 7px;
+        }
+
+        .hair-card {
+            background: #f8efff;
+            border: 2px solid #a56eff;
+            border-radius: 11px;
+            padding: 7px 8px;
+            text-align: center;
+            cursor: pointer;
+            font-size: 0.8rem;
+            font-weight: 700;
+            transition: 0.13s;
+        }
+        .hair-card.selected {
+            background: #ff4fa3;
+            color: #ffffff;
+            border-color: #ffffff;
+            box-shadow: 0 2px 0 #3c096c;
+        }
+
+        .slider-row {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+            font-size: 0.78rem;
+            font-weight: 700;
+        }
+        .slider-top {
+            display: flex;
+            justify-content: space-between;
+        }
+        .slider-row input[type="range"] {
+            width: 100%;
+            accent-color: #ff4fa3;
+            cursor: pointer;
+        }
+
+        .mini-select-row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 6px;
+        }
+        .mini-chip {
+            background: #f5eaff;
+            border: 2px solid #a56eff;
+            border-radius: 9px;
+            padding: 5px 4px;
+            font-size: 0.74rem;
+            font-weight: 700;
+            text-align: center;
+            cursor: pointer;
+        }
+        .mini-chip.active {
+            background: #b8ff3b;
+            border-color: #22063d;
+        }
+
+        .catalog-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+        }
+
+        .card-option {
+            background: linear-gradient(180deg, #ffffff 0%, #f3e4ff 100%);
+            border: 2.5px solid #a56eff;
+            border-radius: 14px;
+            padding: 8px;
+            cursor: pointer;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+            position: relative;
+            transition: 0.14s;
+        }
+        .card-option:hover {
+            transform: translateY(-2px);
+            border-color: #3a7afe;
+        }
+        .card-option.selected {
+            background: linear-gradient(180deg, #fff0f8 0%, #ffc7e3 100%);
+            border-color: #ff4fa3;
+            box-shadow: 0 0 0 3px #b8ff3b, 0 4px 0 #3c096c;
+        }
+        .card-code {
+            position: absolute;
+            top: 5px;
+            right: 5px;
+            background: #b8ff3b;
+            color: #22063d;
+            font-size: 0.6rem;
+            font-weight: 700;
+            padding: 2px 5px;
+            border-radius: 6px;
+            border: 1px solid #22063d;
+        }
+        .card-thumb {
+            width: 58px;
+            height: 58px;
+            border-radius: 12px;
+            background: #ffffff;
+            border: 2px dashed #a56eff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .card-title {
+            font-weight: 700;
+            font-size: 0.82rem;
+            color: #22063d;
+            line-height: 1.15;
+        }
+        .card-pts {
+            font-size: 0.7rem;
+            font-weight: 700;
+            color: #5a189a;
+        }
+
+        /* Espectro y mezclador */
+        .fabrics-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 7px;
+        }
+        .fabric-card {
+            background: #f8efff;
+            border: 2px solid #a56eff;
+            border-radius: 12px;
+            padding: 6px 4px;
+            text-align: center;
+            cursor: pointer;
+            transition: 0.13s;
+        }
+        .fabric-card.selected {
+            border-color: #ff4fa3;
+            box-shadow: 0 0 0 3px #b8ff3b;
+            background: #ffe9f6;
+        }
+        .fabric-dot {
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            margin: 0 auto 3px;
+            border: 2px solid #22063d;
+        }
+
+        .spectrum-canvas-wrap {
+            position: relative;
+            width: 100%;
+            height: 78px;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 2px solid #22063d;
+            cursor: crosshair;
+            touch-action: none;
+        }
+        #hslSpectrumCanvas {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+        .spectrum-cursor {
+            position: absolute;
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            border: 3px solid #ffffff;
+            box-shadow: 0 0 0 2px #22063d;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+            top: 50%;
+            left: 50%;
+        }
+
+        .quick-swatches {
+            display: flex;
+            gap: 5px;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+        .swatch-circle {
+            width: 23px;
+            height: 23px;
+            border-radius: 50%;
+            border: 2px solid #ffffff;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.45);
+            cursor: pointer;
+            transition: transform 0.12s;
+        }
+        .swatch-circle:hover { transform: scale(1.16); }
+
+        .mixer-panel {
+            background: #f5eaff;
+            border: 2px dashed #ff4fa3;
+            border-radius: 10px;
+            padding: 7px 9px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .mixer-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            font-size: 0.78rem;
+            font-weight: 700;
+        }
+        .mixer-row input[type="color"] {
+            width: 34px;
+            height: 26px;
+            border: 2px solid #22063d;
+            border-radius: 6px;
+            padding: 0;
+            cursor: pointer;
+            background: none;
+        }
+        .mixer-row input[type="range"] {
+            flex: 1;
+            accent-color: #ff4fa3;
+            cursor: pointer;
+        }
+
+        /* ==========================================================================
+           6. MANIQUÍ INTERACTIVO (VENTANA CENTRAL)
+           ========================================================================== */
+        .mannequin-stage {
+            background: radial-gradient(circle at 50% 35%, #ffffff 0%, #f1d9ff 58%, #cda6ff 100%);
+            border: 3px solid #a56eff;
+            border-radius: 16px;
+            min-height: 445px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            box-shadow: inset 0 0 24px rgba(255, 79, 163, 0.22);
+        }
+
+        .pedestal-disc {
+            position: absolute;
+            bottom: 10px;
+            width: 195px;
+            height: 34px;
+            background: linear-gradient(180deg, #ff7ab9, #a56eff);
+            border: 3px solid #ffffff;
+            border-radius: 50%;
+            box-shadow: 0 6px 14px rgba(34, 6, 61, 0.5);
+            z-index: 1;
+        }
+
+        .mannequin-holder {
+            position: relative;
+            z-index: 2;
+            width: 270px;
+            height: 420px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .name-input {
+            width: 100%;
+            padding: 8px 12px;
+            border-radius: 12px;
+            border: 2.5px solid #a56eff;
+            font-family: 'Fredoka', sans-serif;
+            font-weight: 700;
+            font-size: 0.94rem;
+            color: #22063d;
+            text-align: center;
+            background: #ffffff;
+            outline: none;
+        }
+        .name-input:focus {
+            border-color: #ff4fa3;
+            box-shadow: 0 0 0 3px rgba(255, 79, 163, 0.25);
+        }
+
+        .glam-bar {
+            background: #22063d;
+            color: #ffffff;
+            border-radius: 12px;
+            padding: 8px 12px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border: 2px solid #3a7afe;
+        }
+
+        /* ==========================================================================
+           7. MESA DE PATRONAJE Y TIJERA (VENTANA DERECHA)
+           ========================================================================== */
+        .drafting-board {
+            background-color: #0b2d4a;
+            background-image:
+                linear-gradient(rgba(58, 122, 254, 0.28) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(58, 122, 254, 0.28) 1px, transparent 1px),
+                linear-gradient(rgba(58, 122, 254, 0.12) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(58, 122, 254, 0.12) 1px, transparent 1px);
+            background-size: 38px 38px, 38px 38px, 7.6px 7.6px, 7.6px 7.6px;
+            border: 3px solid #3a7afe;
+            border-radius: 16px;
+            min-height: 245px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            box-shadow: inset 0 0 22px rgba(0, 0, 0, 0.65);
+        }
+
+        .blueprint-badge {
+            position: absolute;
+            top: 8px;
+            left: 10px;
+            font-size: 0.65rem;
+            color: #c2dbff;
+            background: rgba(11, 45, 74, 0.92);
+            padding: 3px 7px;
+            border: 1px solid #3a7afe;
+            border-radius: 6px;
+        }
+
+        .pattern-svg {
+            width: 100%;
+            max-width: 260px;
+            height: 205px;
+            overflow: visible;
+        }
+
+        .pattern-outline {
+            stroke: #b8ff3b;
+            stroke-width: 2.5;
+            stroke-dasharray: 6 4;
+            fill: rgba(255, 255, 255, 0.14);
+            transition: all 0.25s ease;
+        }
+        .pattern-outline.stitched {
+            stroke: #ff4fa3;
+            stroke-dasharray: none;
+            fill: rgba(255, 79, 163, 0.28);
+        }
+
+        .cut-node {
+            cursor: pointer;
+        }
+        .cut-node:hover circle {
+            r: 13;
+            fill: #ff4fa3;
+        }
+
+        .scissor-panel {
+            background: #ffffff;
+            border: 2.5px solid #ff4fa3;
+            border-radius: 14px;
+            padding: 9px 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+        }
+        .scissor-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.76rem;
+            font-weight: 700;
+            color: #ff4fa3;
+        }
+        .scissor-btns {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 6px;
+        }
+        .trim-btn {
+            background: #f5eaff;
+            border: 2px solid #a56eff;
+            border-radius: 10px;
+            padding: 6px 8px;
+            font-family: 'Fredoka', sans-serif;
+            font-size: 0.76rem;
+            font-weight: 700;
+            color: #22063d;
+            cursor: pointer;
+            transition: 0.14s;
+        }
+        .trim-btn.active {
+            background: #b8ff3b;
+            border-color: #22063d;
+            box-shadow: 0 2px 0 #22063d;
+        }
+
+        .tech-card {
+            background: #ffffff;
+            border: 2px solid #a56eff;
+            border-radius: 12px;
+            padding: 8px 10px;
+            font-size: 0.78rem;
+            line-height: 1.38;
+        }
+
+        /* ==========================================================================
+           8. PASARELA FINAL (RUNWAY SHOW)
+           ========================================================================== */
+        .runway-overlay {
+            position: fixed;
+            inset: 0;
+            background: radial-gradient(circle at 50% 20%, #3c096c 0%, #10002b 75%, #05000d 100%);
+            z-index: 100;
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px;
+            overflow-y: auto;
+        }
+        .runway-overlay.active { display: flex; }
+
+        .runway-top {
+            width: 100%;
+            max-width: 1180px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .runway-heading {
+            margin: 0;
+            font-size: clamp(1.2rem, 2.7vw, 2rem);
+            color: #ffffff;
+            text-shadow: 0 0 15px #ff4fa3, 2px 2px 0 #3c096c;
+        }
+
+        .catwalk-stage {
+            position: relative;
+            width: 100%;
+            max-width: 1120px;
+            height: 470px;
+            border: 4px solid #ff4fa3;
+            border-radius: 24px;
+            background: linear-gradient(180deg, #160029 0%, #2b0644 45%, #120024 100%);
+            box-shadow: 0 0 40px rgba(255, 79, 163, 0.65), inset 0 0 50px rgba(58, 122, 254, 0.35);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .spot-beam {
+            position: absolute;
+            top: -30px;
+            width: 240px;
+            height: 540px;
+            background: linear-gradient(180deg, rgba(255,255,255,0.42) 0%, rgba(58,122,254,0.14) 65%, transparent 100%);
+            clip-path: polygon(35% 0%, 65% 0%, 100% 100%, 0% 100%);
+            pointer-events: none;
+            transform-origin: top center;
+        }
+        .beam-left { left: 16%; animation: beamSwingL 4s infinite alternate ease-in-out; }
+        .beam-right {
+            right: 16%;
+            animation: beamSwingR 4.4s infinite alternate ease-in-out;
+            background: linear-gradient(180deg, rgba(255,79,163,0.45) 0%, rgba(184,255,59,0.14) 65%, transparent 100%);
+        }
+        @keyframes beamSwingL { 0% { transform: rotate(-16deg); } 100% { transform: rotate(18deg); } }
+        @keyframes beamSwingR { 0% { transform: rotate(16deg); } 100% { transform: rotate(-18deg); } }
+
+        .catwalk-runway {
+            position: absolute;
+            bottom: 0;
+            width: 74%;
+            height: 205px;
+            background: linear-gradient(180deg, #ff4fa3 0%, #a56eff 45%, #3a7afe 100%);
+            clip-path: polygon(22% 0%, 78% 0%, 100% 100%, 0% 100%);
+            border-top: 4px solid #ffffff;
+            box-shadow: 0 -10px 28px rgba(255, 79, 163, 0.8);
+        }
+
+        .runway-model-wrap {
+            position: relative;
+            z-index: 5;
+            transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease;
+        }
+        .walking {
+            animation: strutAnim 0.65s infinite alternate ease-in-out;
+        }
+        @keyframes strutAnim {
+            0% { transform: translateY(0px) rotate(-1.2deg); }
+            100% { transform: translateY(-9px) rotate(1.2deg); }
+        }
+
+        .runway-info-card {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            background: rgba(34, 6, 61, 0.92);
+            border: 2.5px solid #b8ff3b;
+            border-radius: 16px;
+            padding: 12px 16px;
+            color: #ffffff;
+            max-width: 285px;
+            z-index: 9;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.6);
+        }
+
+        .paparazzi-flash {
+            position: absolute;
+            width: 75px;
+            height: 75px;
+            border-radius: 50%;
+            background: radial-gradient(circle, #ffffff 0%, rgba(255,255,255,0) 70%);
+            pointer-events: none;
+            z-index: 8;
+            animation: flashBurst 0.45s ease-out forwards;
+        }
+        @keyframes flashBurst {
+            0% { transform: scale(0.2); opacity: 1; }
+            100% { transform: scale(2.3); opacity: 0; }
+        }
+
+        .crowd-bar {
+            position: absolute;
+            bottom: 10px;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            padding: 0 24px;
+            font-size: 26px;
+            pointer-events: none;
+            z-index: 4;
+        }
+
+        .judges-bar {
+            width: 100%;
+            max-width: 1120px;
+            background: linear-gradient(180deg, #ffffff 0%, #f3d5ff 100%);
+            border: 3px solid #ff4fa3;
+            border-radius: 18px;
+            padding: 12px 16px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .toast-popup {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%) translateY(110px);
+            background: linear-gradient(90deg, #ff4fa3, #3a7afe);
+            color: #ffffff;
+            font-weight: 700;
+            padding: 11px 22px;
+            border-radius: 999px;
+            border: 3px solid #b8ff3b;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.55);
+            z-index: 999;
+            transition: transform 0.28s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            text-align: center;
+        }
+        .toast-popup.show {
+            transform: translateX(-50%) translateY(0);
+        }
+    
+        /* V1.3 — Dirección de arte: Chrome Millennium */
+        :root {
+            --chrome: linear-gradient(145deg,#fff 0%,#dce4f7 12%,#b4a0d9 24%,#fff 39%,#8d9fbd 49%,#e5faff 60%,#f9b9e8 77%,#d3c8ff 90%,#fff);
+            --holo: linear-gradient(115deg,#ffd0ea,#f7f5ff 24%,#b9eaff 44%,#d6c1ff 65%,#fff1c8 85%,#ffb9df);
+            --window-bg: #f9f4ff;
+        }
+        body { background-color:#180b30; background-image:radial-gradient(ellipse at 12% 0%,#70265d88,transparent 48%),radial-gradient(ellipse at 95% 85%,#245f9c77,transparent 50%),linear-gradient(135deg,#211039,#100a26); }
+        .y2k-header { margin-top:18px; padding:14px 20px; border:3px solid transparent; background:linear-gradient(110deg,#8c185e,#c83791 45%,#6342a5) padding-box,var(--chrome) border-box; box-shadow:0 6px 0 #190d35,0 12px 30px #0005,inset 0 1px 0 #fff9; }
+        .brand-title { letter-spacing:1px; text-shadow:0 2px 2px #39103e,0 0 12px #fff4; }
+        .brand-sub { color:#f4e8ff; letter-spacing:.8px; }
+        .brand-emblem { border:3px solid transparent; background:linear-gradient(140deg,#a353df,#447ee0) padding-box,var(--chrome) border-box; }
+        .top-dashboard { gap:16px; margin:10px auto 16px; }
+        .workspace-grid { gap:16px; }
+        .dash-card,.y2k-window { border:3px solid transparent; background:linear-gradient(160deg,#fff,#f0e7fc) padding-box,var(--chrome) border-box; box-shadow:0 5px 0 #21123f,0 12px 24px #0005; }
+        .dash-card { padding:13px 15px; }
+        .win-bar { position:relative; isolation:isolate; background:linear-gradient(105deg,#6951ae,#c34496 55%,#4977b9); border-bottom:2px solid #fff9; padding:11px 14px; }
+        .win-bar::after { content:''; position:absolute; inset:0 0 48%; background:linear-gradient(#fff5,#fff0); pointer-events:none; z-index:-1; }
+        .win-title { letter-spacing:.4px; text-shadow:0 1px 2px #27103f; }
+        .win-dots span { background:var(--holo); box-shadow:inset 0 1px 2px white,0 1px 3px #22063d88; border:1px solid #fff; }
+        .win-dots span:nth-child(2) { background:linear-gradient(#fff,#81c9fa,#4273d4); }
+        .win-dots span:nth-child(3) { background:linear-gradient(#fff,#ffa7d7,#ce3188); }
+        .win-body { padding:15px; gap:12px; }
+        .y2k-btn { position:relative; isolation:isolate; overflow:hidden; border:2px solid transparent; background:linear-gradient(180deg,#fff,#d5c9e8 48%,#ac9ac8 50%,#f0e6fc) padding-box,var(--chrome) border-box; color:#301747; text-shadow:none; box-shadow:0 3px 0 #39245c,0 5px 8px #22063d33,inset 0 1px 0 #fff; transition:transform .18s ease,filter .18s ease,box-shadow .18s ease; }
+        .btn-pink { background:linear-gradient(#f99bce,#dc4c9d 48%,#ae286f 50%,#e56cae) padding-box,var(--chrome) border-box; color:white; text-shadow:0 1px 2px #681345; }
+        .btn-blue { background:linear-gradient(#a7d7ff,#608fdf 48%,#3e5eac 50%,#7299e7) padding-box,var(--chrome) border-box; color:white; text-shadow:0 1px 2px #233c76; }
+        .btn-lime { background:linear-gradient(#f2ffd3,#c6ed8b 48%,#a1c95d 50%,#dcf7a7) padding-box,var(--chrome) border-box; }
+        .btn-runway { background:linear-gradient(110deg,#fff1bf,#f6a4ce,#c1d9ff,#fff1bf) padding-box,var(--chrome) border-box; animation:none; }
+        .y2k-btn::after { content:''; position:absolute; inset:0; background:linear-gradient(110deg,transparent 20%,#fff9 48%,transparent 72%); transform:translateX(-120%); transition:transform .55s ease; pointer-events:none; }
+        .y2k-btn:hover:not(:disabled)::after { transform:translateX(120%); }
+        .y2k-btn:hover:not(:disabled) { box-shadow:0 4px 0 #39245c,0 6px 14px #b26cce55; }
+        .box-section,.tech-card,.scissor-panel { border:1px solid #d5c3e8; box-shadow:0 2px 6px #39245c0d; padding:11px; }
+        .section-label,.dash-header { color:#59377f; letter-spacing:.3px; }
+        .card-option,.fabric-card,.hair-card,.gender-card,.mini-chip,.trim-btn,.sub-tab,.step-pill,.look-slot { transition:transform .18s ease,background .18s ease,border-color .18s ease,box-shadow .18s ease; }
+        .card-option,.fabric-card,.hair-card,.gender-card { border:1.5px solid #c9b5e3; background:linear-gradient(155deg,#fff,#f5edff); }
+        .card-option:hover,.fabric-card:hover,.hair-card:hover,.gender-card:hover,.mini-chip:hover,.trim-btn:hover,.sub-tab:hover,.look-slot:hover,.step-pill:hover { transform:translateY(-2px); border-color:#c84e9b; box-shadow:0 4px 10px #6a36752b; }
+        .card-option.selected,.fabric-card.selected,.gender-card.selected,.hair-card.selected,.look-slot.active { border-color:#bd398e; box-shadow:0 0 0 2px #e6c6ff,0 3px 8px #8c4ba333; }
+        .card-thumb { background:radial-gradient(ellipse at 35% 20%,#fff,#ece1f8); border:1px solid #d7c6ec; }
+        .card-code { background:#eee2fa; border:1px solid #c2a8df; color:#583579; }
+        .mannequin-stage { border:2px solid transparent; background:radial-gradient(ellipse at 50% 30%,#fff 0%,#f4eaff 60%,#d2c2ec 100%) padding-box,var(--chrome) border-box; box-shadow:inset 0 0 22px #7952aa22; }
+        .pedestal-disc { background:linear-gradient(#fff,#d0b6ef 40%,#8472b5 65%,#e9cffa); border:2px solid #fff; }
+        .glam-bar { border:2px solid transparent; background:linear-gradient(110deg,#302046,#46306b) padding-box,var(--chrome) border-box; }
+        .drafting-board { border:2px solid #8eabdf; box-shadow:inset 0 0 20px #0005,0 3px 8px #38245c22; }
+        .name-input { border:1.5px solid #c5b0e2; }
+        .y2k-btn:focus-visible, .name-input:focus-visible, input:focus-visible { outline:3px solid #a34dbf; outline-offset:3px; }
+        .catwalk-stage { border:4px solid transparent; background:linear-gradient(180deg,#160029,#2b0644 45%,#120024) padding-box,var(--chrome) border-box; }
+        .judges-bar { border:3px solid transparent; background:linear-gradient(#fff,#eee2fc) padding-box,var(--chrome) border-box; }
+        @media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; } }
+
+    </style>
+</head>
+<body>
+
+    <div class="bg-sparkle" style="top:7%; left:3%;">✨</div>
+    <div class="bg-sparkle" style="top:18%; right:4%; animation-delay:1.1s;">💖</div>
+    <div class="bg-sparkle" style="bottom:14%; left:3%; animation-delay:2.1s;">🦋</div>
+    <div class="bg-sparkle" style="bottom:10%; right:4%; animation-delay:1.6s;">⭐</div>
+
+    <!-- ======================================================================
+         CABECERA DEL TALLER
+         ====================================================================== -->
+    <header class="y2k-header">
+        <div class="brand-box">
+            <div class="brand-emblem">✨</div>
+            <div>
+                <h1 class="brand-title">Y2K COUTURE STUDIO</h1>
+                <span class="brand-sub retro-font">★ ASPECTO, PATRONAJE Y PASARELA 2000 ★</span>
+            </div>
+        </div>
+
+        <div class="header-actions">
+            <button id="btnAudio" class="y2k-btn btn-silver">🔊 Audio: ON</button>
+            <button id="btnAddLook" class="y2k-btn btn-blue">➕ Añadir Conjunto</button>
+            <button id="btnStartRunway" class="y2k-btn btn-runway" disabled>👠 ¡PASARELA FINAL! (0/3)</button>
+        </div>
+    </header>
+
+    <!-- ======================================================================
+         PANEL DE 4 ETAPAS Y GESTOR DE COLECCIÓN
+         ====================================================================== -->
+    <section class="top-dashboard">
+        <div class="dash-card">
+            <div class="dash-header retro-font">
+                <span>📐 ETAPAS DEL ESTUDIO Y2K</span>
+                <span id="stageCounterText" style="color:#ff4fa3;">ETAPA 1 DE 4</span>
+            </div>
+            <div class="steps-row">
+                <div class="step-pill active" id="pillStage1" onclick="setStage(1)">
+                    <small class="retro-font">ETAPA 01</small>
+                    <strong>🧬 Aspecto</strong>
+                </div>
+                <div class="step-pill" id="pillStage2" onclick="setStage(2)">
+                    <small class="retro-font">ETAPA 02</small>
+                    <strong>✂️ Patronaje</strong>
+                </div>
+                <div class="step-pill" id="pillStage3" onclick="setStage(3)">
+                    <small class="retro-font">ETAPA 03</small>
+                    <strong>🎨 Telas & Color</strong>
+                </div>
+                <div class="step-pill" id="pillStage4" onclick="setStage(4)">
+                    <small class="retro-font">ETAPA 04</small>
+                    <strong>👜 Complementos</strong>
+                </div>
+            </div>
+        </div>
+
+        <div class="dash-card">
+            <div class="dash-header retro-font">
+                <span>👗 COLECCIÓN (MÍN. 3 LOOKS)</span>
+                <span id="looksReadyBadge" style="color:#3a7afe;">0 / 3 LISTOS</span>
+            </div>
+            <div class="looks-row" id="looksSlotsRow"></div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+         ÁREA DE TRABAJO DE 3 VENTANAS RETRO
+         ====================================================================== -->
+    <main class="workspace-grid">
+
+        <!-- VENTANA IZQUIERDA -->
+        <section class="y2k-window">
+            <div class="win-bar">
+                <span class="win-title retro-font" id="leftWinTitle">🧬 ETAPA 1: ASPECTO FÍSICO</span>
+                <div class="win-dots"><span></span><span></span><span></span></div>
+            </div>
+            <div class="win-body" id="leftWinBody"></div>
+        </section>
+
+        <!-- VENTANA CENTRAL: MANIQUÍ INTERACTIVO -->
+        <section class="y2k-window mannequin-col">
+            <div class="win-bar">
+                <span class="win-title retro-font">💖 MANIQUÍ FIGURÍN Y2K</span>
+                <div class="win-dots"><span></span><span></span><span></span></div>
+            </div>
+            <div class="win-body">
+                <input type="text" id="lookTitleInput" class="name-input" maxlength="28" placeholder="Nombre del conjunto...">
+
+                <div class="mannequin-stage">
+                    <div class="mannequin-holder" id="mannequinSvgContainer"></div>
+                    <div class="pedestal-disc"></div>
+                </div>
+
+                <div class="glam-bar">
+                    <span class="retro-font" style="font-size:0.74rem; color:#c2dbff;">PUNTOS GLAM:</span>
+                    <span id="glamScoreLabel" style="font-weight:700; color:#b8ff3b; font-size:1rem;">★★★★☆ (88 pts)</span>
+                </div>
+
+                <div style="display:flex; gap:8px;">
+                    <button id="btnPrevStep" class="y2k-btn btn-silver" style="flex:1;" onclick="prevStage()">⬅️ Anterior</button>
+                    <button id="btnNextStep" class="y2k-btn btn-pink" style="flex:1.4;" onclick="nextStage()">Siguiente Etapa ➡️</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- VENTANA DERECHA: MESA DE CORTE Y TIJERA -->
+        <section class="y2k-window">
+            <div class="win-bar">
+                <span class="win-title retro-font">📐 MESA DE CORTE & TIJERA</span>
+                <div class="win-dots"><span></span><span></span><span></span></div>
+            </div>
+            <div class="win-body">
+                <div id="cutStatusBanner" style="background:linear-gradient(90deg,#ff4fa3,#a56eff); color:#fff; border:2px solid #b8ff3b; border-radius:11px; padding:7px 10px; font-size:0.79rem; font-weight:700; text-align:center;">
+                    ✂️ Haz clic en los 4 nodos lima del patrón para recortar la tela
+                </div>
+
+                <div class="drafting-board">
+                    <span class="blueprint-badge retro-font" id="patternCodeTag">MOLDE: TOP-HL01 // LARGO ORIGINAL</span>
+                    <svg class="pattern-svg" viewBox="0 0 260 215" id="draftingSvg"></svg>
+                </div>
+
+                <div class="scissor-panel">
+                    <div class="scissor-header">
+                        <span>✂️ HERRAMIENTA TIJERA (RECORTAR PRENDA)</span>
+                        <span class="retro-font" id="scissorTargetLabel" style="font-size:0.68rem;">SUPERIOR</span>
+                    </div>
+                    <div class="scissor-btns" id="scissorButtonsGrid"></div>
+                </div>
+
+                <div class="tech-card" id="techCardInfo"></div>
+
+                <button class="y2k-btn btn-lime" style="width:100%; padding:10px;" onclick="saveCurrentLook()">
+                    💾 GUARDAR CONJUNTO EN COLECCIÓN
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ======================================================================
+         PANTALLA DE PASARELA FINAL (RUNWAY)
+         ====================================================================== -->
+    <div class="runway-overlay" id="runwayOverlay">
+        <div class="runway-top">
+            <h2 class="runway-heading">✨ MILLENNIUM RUNWAY SHOW 2000 ✨</h2>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                <button class="y2k-btn btn-silver" onclick="closeRunway()">⬅️ Volver al Taller</button>
+                <button class="y2k-btn btn-pink" onclick="resetCollection()">🔄 Nueva Colección</button>
+            </div>
+        </div>
+
+        <div class="catwalk-stage" id="catwalkStage">
+            <div class="spot-beam beam-left"></div>
+            <div class="spot-beam beam-right"></div>
+
+            <div class="runway-info-card">
+                <div class="retro-font" style="font-size:0.7rem; color:#b8ff3b;" id="rwLookNum">MODELO 1 DE 3</div>
+                <div style="font-size:1.1rem; font-weight:700; margin:4px 0;" id="rwLookTitle">Look #1</div>
+                <div style="font-size:0.79rem; color:#c2dbff;" id="rwLookDesc">Top + Falda</div>
+                <div style="margin-top:6px; font-weight:700; color:#ff4fa3;" id="rwLookScore">Puntuación: 95 / 100 💖</div>
+            </div>
+
+            <div class="runway-model-wrap walking" id="rwModelContainer"></div>
+
+            <div class="catwalk-runway"></div>
+
+            <div class="crowd-bar">
+                <span>📸✨📱</span>
+                <span>👏💖🌟</span>
+                <span>📸✨🤩</span>
+            </div>
+        </div>
+
+        <div class="judges-bar">
+            <div style="flex:1; min-width:240px;">
+                <div class="retro-font" style="font-size:0.7rem; color:#a56eff;">CRÍTICA REVISTA Y2K FASHION:</div>
+                <div id="rwJudgeQuote" style="font-weight:700; font-size:0.96rem; color:#22063d;">"¡Puro glamour cibernético del 2000!"</div>
+            </div>
+            <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                <div class="retro-font" id="rwTotalPoints" style="background:#22063d; color:#b8ff3b; padding:8px 12px; border-radius:11px; font-size:0.78rem;">
+                    TOTAL: 0 PTS
+                </div>
+                <button class="y2k-btn btn-silver" id="btnRwPause" onclick="toggleRunwayAuto()">⏸️ Pausar</button>
+                <button class="y2k-btn btn-blue" onclick="stepRunway(-1)">⬅️ Anterior</button>
+                <button class="y2k-btn btn-pink" onclick="stepRunway(1)">Siguiente ➡️</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast-popup" id="toastPopup">✨ ¡Listo!</div>
+
+    <script>
+        /* ====================================================================
+           1. CATÁLOGOS DE PEINADOS, PATRONES, TELAS Y COMPLEMENTOS
+           ==================================================================== */
+        const HAIRSTYLES = [
+            { id: 'high_ponytail', name: 'Coleta Alta 2000' },
+            { id: 'straight_bangs', name: 'Melena Lisa + Flequillo' },
+            { id: 'space_buns', name: 'Doble Moño Espacial' },
+            { id: 'spiky_gel', name: 'Spiky Gel Y2K' },
+            { id: 'layered_mid', name: 'Melena Media Capeada' }
+        ];
+
+        const SKIN_SWATCHES = ['#ffe5d1', '#f7c9a9', '#e5ad86', '#c6865c', '#8d5524', '#4e2e16'];
+        const HAIR_SWATCHES = ['#ff4fa3', '#3a7afe', '#b8ff3b', '#ffd166', '#4a2c18', '#16161d', '#a56eff', '#e63946'];
+
+        const PATTERNS = {
+            tops: [
+                {
+                    id: 'halter',
+                    name: 'Top Halter Mariposa',
+                    code: 'TOP-HL01',
+                    desc: 'Escote halter con lazada superior y corte entallado.',
+                    darts: '2 pinzas de busto + lazada al cuello',
+                    nodes: [[85, 42], [175, 42], [192, 132], [68, 132]],
+                    trims: {
+                        normal: { label: 'Largo Original', pattern: 'M 95,35 L 115,35 L 130,65 L 145,35 L 165,35 L 195,132 L 65,132 Z' },
+                        crop: { label: 'Micro-Crop', pattern: 'M 95,35 L 115,35 L 130,65 L 145,35 L 165,35 L 184,102 L 76,102 Z' },
+                        cutout: { label: 'Pico + Cut-Out', pattern: 'M 95,35 L 115,35 L 130,65 L 145,35 L 165,35 L 195,120 L 130,145 L 65,120 Z' },
+                        diag: { label: 'Corte Diagonal', pattern: 'M 95,35 L 115,35 L 130,65 L 145,35 L 165,35 L 195,138 L 68,104 Z' }
+                    },
+                    glam: 28
+                },
+                {
+                    id: 'plush_jacket',
+                    name: 'Chaqueta Cropped Peluche',
+                    code: 'TOP-PJ02',
+                    desc: 'Chaqueta corta con cuello envolvente y mangas ajustadas.',
+                    darts: 'Cremallera central + puños peluche',
+                    nodes: [[58, 42], [202, 42], [192, 126], [68, 126]],
+                    trims: {
+                        normal: { label: 'Largo Original', pattern: 'M 88,36 L 172,36 L 210,118 L 186,125 L 172,94 L 168,126 L 92,126 L 88,94 L 74,125 L 50,118 Z' },
+                        crop: { label: 'Bolero / Micro', pattern: 'M 88,36 L 172,36 L 204,102 L 182,108 L 172,88 L 168,104 L 92,104 L 88,88 L 78,108 L 56,102 Z' },
+                        cutout: { label: 'Chaleco Sin Mangas', pattern: 'M 88,36 L 172,36 L 172,126 L 88,126 Z' },
+                        diag: { label: 'Bajo Diagonal', pattern: 'M 88,36 L 172,36 L 210,118 L 186,125 L 172,94 L 168,134 L 92,108 L 88,94 L 74,125 L 50,118 Z' }
+                    },
+                    glam: 33
+                },
+                {
+                    id: 'asym_shoulder',
+                    name: 'Top Asimétrico Hombro',
+                    code: 'TOP-AS03',
+                    desc: 'Un hombro descubierto con escote diagonal estilo 2000.',
+                    darts: 'Pinza lateral + ribete elástico',
+                    nodes: [[78, 40], [182, 62], [188, 134], [72, 134]],
+                    trims: {
+                        normal: { label: 'Largo Original', pattern: 'M 82,40 L 114,40 L 182,66 L 188,134 L 72,134 Z' },
+                        crop: { label: 'Mini Crop', pattern: 'M 82,40 L 114,40 L 182,66 L 184,104 L 76,104 Z' },
+                        cutout: { label: 'Cut-Out Central', pattern: 'M 82,40 L 114,40 L 182,66 L 188,134 L 130,115 L 72,134 Z' },
+                        diag: { label: 'Doble Diagonal', pattern: 'M 82,40 L 114,40 L 182,66 L 188,140 L 72,110 Z' }
+                    },
+                    glam: 31
+                },
+                {
+                    id: 'cyber_mesh',
+                    name: 'Camiseta Cyber / Bomber',
+                    code: 'TOP-CM04',
+                    desc: 'Corte urbano versátil ideal para look femenino o masculino.',
+                    darts: 'Cuello ribeteado + costura lateral',
+                    nodes: [[62, 45], [198, 45], [184, 132], [76, 132]],
+                    trims: {
+                        normal: { label: 'Largo Original', pattern: 'M 86,42 Q 130,58 174,42 L 204,80 L 182,94 L 172,78 L 174,132 L 86,132 L 88,78 L 78,94 L 56,80 Z' },
+                        crop: { label: 'Cropped Urbano', pattern: 'M 86,42 Q 130,58 174,42 L 204,80 L 182,94 L 172,78 L 172,106 L 88,106 L 88,78 L 78,94 L 56,80 Z' },
+                        cutout: { label: 'Tank Sin Mangas', pattern: 'M 92,42 Q 130,58 168,42 L 174,132 L 86,132 Z' },
+                        diag: { label: 'Corte Diagonal', pattern: 'M 86,42 L 174,42 L 204,80 L 182,94 L 174,138 L 86,110 L 78,94 L 56,80 Z' }
+                    },
+                    glam: 30
+                }
+            ],
+            bottoms: [
+                {
+                    id: 'flare_pants',
+                    name: 'Pantalón Campana Tiro Bajo',
+                    code: 'BTM-FL01',
+                    desc: 'Ajustado en cadera y muslo con campana amplia abajo.',
+                    darts: '2 pinzas traseras + abertura campana',
+                    nodes: [[80, 40], [180, 40], [204, 175], [56, 175]],
+                    trims: {
+                        normal: { label: 'Campana Larga', pattern: 'M 82,40 L 178,40 L 174,104 L 205,175 L 144,175 L 130,98 L 116,175 L 55,175 L 86,104 Z' },
+                        crop: { label: 'Capri Pirata', pattern: 'M 82,40 L 178,40 L 182,126 L 142,126 L 130,98 L 118,126 L 78,126 Z' },
+                        cutout: { label: 'Hot Short', pattern: 'M 82,40 L 178,40 L 186,96 L 136,96 L 130,86 L 124,96 L 74,96 Z' },
+                        diag: { label: 'Pernera Asimétrica', pattern: 'M 82,40 L 178,40 L 205,175 L 144,175 L 130,98 L 118,122 L 74,122 Z' }
+                    },
+                    glam: 32
+                },
+                {
+                    id: 'pleated_skirt',
+                    name: 'Falda Tablas Mini',
+                    code: 'BTM-PL02',
+                    desc: 'Minifalda plisada de tiro bajo con vuelo dinámico.',
+                    darts: '6 pliegues marcados + pretina ancha',
+                    nodes: [[78, 52], [182, 52], [204, 148], [56, 148]],
+                    trims: {
+                        normal: { label: 'Mini Original', pattern: 'M 80,52 L 180,52 L 204,148 L 56,148 Z' },
+                        crop: { label: 'Micro-Mini', pattern: 'M 80,52 L 180,52 L 195,112 L 65,112 Z' },
+                        cutout: { label: 'Abertura Frontal', pattern: 'M 80,52 L 180,52 L 204,148 L 138,148 L 130,106 L 122,148 L 56,148 Z' },
+                        diag: { label: 'Corte Diagonal', pattern: 'M 80,52 L 180,52 L 204,162 L 130,132 L 56,154 Z' }
+                    },
+                    glam: 31
+                },
+                {
+                    id: 'cargo_parachute',
+                    name: 'Pantalón Cargo Paracaídas',
+                    code: 'BTM-CG03',
+                    desc: 'Silueta holgada paracaídas con bolsillos cargo laterales.',
+                    darts: 'Jaretas laterales + bolsillos fuelle',
+                    nodes: [[76, 40], [184, 40], [204, 175], [56, 175]],
+                    trims: {
+                        normal: { label: 'Largo Paracaídas', pattern: 'M 78,40 L 182,40 L 196,175 L 142,175 L 130,96 L 118,175 L 64,175 Z' },
+                        crop: { label: 'Bermuda Cargo', pattern: 'M 78,40 L 182,40 L 188,126 L 142,126 L 130,96 L 118,126 L 72,126 Z' },
+                        cutout: { label: 'Short Cargo', pattern: 'M 78,40 L 182,40 L 188,96 L 136,96 L 130,86 L 124,96 L 72,96 Z' },
+                        diag: { label: 'Bajo Asimétrico', pattern: 'M 78,40 L 182,40 L 196,175 L 142,175 L 130,96 L 118,124 L 72,110 Z' }
+                    },
+                    glam: 34
+                },
+                {
+                    id: 'asym_dress',
+                    name: 'Vestido Cut-Out Asimétrico',
+                    code: 'DRS-AS04',
+                    desc: 'Vestido integral de pasarela con abertura lateral y bajo diagonal.',
+                    darts: 'Pinza lateral + cut-out cintura',
+                    isFullDress: true,
+                    nodes: [[86, 36], [174, 58], [186, 165], [74, 146]],
+                    trims: {
+                        normal: { label: 'Largo Original', pattern: 'M 86,36 L 108,36 L 122,60 L 174,60 L 188,166 L 72,146 Z' },
+                        crop: { label: 'Micro-Vestido', pattern: 'M 86,36 L 108,36 L 122,60 L 174,60 L 182,130 L 76,120 Z' },
+                        cutout: { label: 'Doble Cut-Out', pattern: 'M 86,36 L 108,36 L 122,60 L 174,60 L 178,100 L 145,106 L 180,115 L 188,166 L 72,146 Z' },
+                        diag: { label: 'Diagonal Invertido', pattern: 'M 152,36 L 174,36 L 138,60 L 86,60 L 72,166 L 188,146 Z' }
+                    },
+                    glam: 38
+                }
+            ]
+        };
+
+        const FABRICS = [
+            { id: 'satin', name: 'Satén Brillo', bonus: 12 },
+            { id: 'denim', name: 'Denim Y2K', bonus: 10 },
+            { id: 'vinyl', name: 'Vinilo Charol', bonus: 15 },
+            { id: 'velvet', name: 'Terciopelo', bonus: 11 },
+            { id: 'plaid', name: 'Cuadros Pop', bonus: 13 },
+            { id: 'leopard', name: 'Animal / Camo', bonus: 14 }
+        ];
+
+        const QUICK_COLORS = [
+            '#ff4fa3', '#ff8ac4', '#3a7afe', '#b8ff3b', '#a56eff',
+            '#ff6d00', '#00e5c3', '#ffbe0b', '#231f20', '#f8f9fa'
+        ];
+
+        const ACCESSORIES = {
+            eyewear: [
+                { id: 'none', name: 'Sin Gafas', icon: '👀', bonus: 0 },
+                { id: 'visor', name: 'Gafas Visor Rimless', icon: '🕶️', bonus: 12 },
+                { id: 'heart', name: 'Lentes Corazón Y2K', icon: '😍', bonus: 14 }
+            ],
+            bags: [
+                { id: 'none', name: 'Sin Bolso', icon: '🚫', bonus: 0 },
+                { id: 'baguette', name: 'Baguette XL', icon: '👜', bonus: 13 },
+                { id: 'heartbag', name: 'Corazón Glam XL', icon: '💖', bonus: 15 },
+                { id: 'cyberpack', name: 'Mochila Cyber Cadena', icon: '🎒', bonus: 14 }
+            ],
+            belts: [
+                { id: 'none', name: 'Sin Cinturón', icon: '➖', bonus: 0 },
+                { id: 'chain', name: 'Cadena Metálica', icon: '⛓️', bonus: 12 },
+                { id: 'butterfly', name: 'Hebilla Mariposa', icon: '🦋', bonus: 14 }
+            ],
+            headneck: [
+                { id: 'none', name: 'Sin Gargantilla/Visera', icon: '✨', bonus: 0 },
+                { id: 'choker', name: 'Gargantilla Joya', icon: '💎', bonus: 12 },
+                { id: 'cap', name: 'Visera / Gorra 2000', icon: '🧢', bonus: 14 }
+            ],
+            shoes: [
+                { id: 'platforms', name: 'Botas Plataforma XL', icon: '👢', bonus: 14 },
+                { id: 'strappy', name: 'Zapatillas Chunky', icon: '👟', bonus: 12 }
+            ]
+        };
+
+        /* ====================================================================
+           2. ESTADO GLOBAL DEL JUEGO
+           ==================================================================== */
+        const state = {
+            stage: 1,               // 1: Aspecto, 2: Patronaje, 3: Materiales & Color, 4: Complementos
+            appearanceTab: 'base',  // 'base' | 'face' | 'body'
+            patternTab: 'tops',     // 'tops' | 'bottoms'
+            colorTarget: 'top',     // 'top' | 'bottom'
+            scissorTarget: 'top',   // 'top' | 'bottom'
+            activeLook: 0,
+            audioOn: true,
+            runwayIdx: 0,
+            runwayAuto: true,
+            looks: [
+                createLook(1, 'Diva Cyber Pop'),
+                createLook(2, 'Icono Millennium'),
+                createLook(3, 'Estrella Club 2000')
+            ]
+        };
+
+        function createLook(num, label) {
+            return {
+                name: `Look #${num}: ${label}`,
+                saved: false,
+                model: {
+                    gender: 'female',
+                    hairstyle: 'high_ponytail',
+                    hairColor: '#ff4fa3',
+                    skinColor: '#ffd9be',
+                    eyeSize: 1.0,
+                    eyeStyle: 'almond',
+                    browStyle: 'arched',
+                    lipStyle: 'gloss',
+                    lipSize: 1.0,
+                    noseSize: 1.0,
+                    shoulderWidth: 1.0,
+                    waistWidth: 1.0,
+                    hipWidth: 1.0,
+                    torsoLength: 1.0,
+                    legLength: 1.0
+                },
+                topId: 'halter',
+                bottomId: 'pleated_skirt',
+                topTrim: 'normal',
+                bottomTrim: 'normal',
+                cutNodes: [false, false, false, false],
+                topFabric: 'satin',
+                topColor: '#ff4fa3',
+                topMixA: '#ff4fa3',
+                topMixB: '#3a7afe',
+                topMixRatio: 0,
+                bottomFabric: 'denim',
+                bottomColor: '#3a7afe',
+                bottomMixA: '#3a7afe',
+                bottomMixB: '#b8ff3b',
+                bottomMixRatio: 0,
+                accColor: '#b8ff3b',
+                acc: {
+                    eyewear: 'visor',
+                    bags: 'baguette',
+                    belts: 'butterfly',
+                    headneck: 'choker',
+                    shoes: 'platforms'
+                }
+            };
+        }
+
+        function currentLook() {
+            return state.looks[state.activeLook];
+        }
+
+        function isFullDressLook(look) {
+            const b = PATTERNS.bottoms.find(x => x.id === look.bottomId);
+            return Boolean(b && b.isFullDress);
+        }
+
+        /* ====================================================================
+           3. UTILIDADES DE COLOR Y SINTETIZADOR DE AUDIO
+           ==================================================================== */
+        function hexToRgb(hex) {
+            const clean = (hex || '#ff4fa3').replace('#', '');
+            const num = parseInt(clean.length === 3 ? clean.split('').map(c => c + c).join('') : clean, 16);
+            return { r: (num >> 16) & 255, g: (num >> 8) & 255, b: num & 255 };
+        }
+
+        function rgbToHex(r, g, b) {
+            const clamp = v => Math.max(0, Math.min(255, Math.round(v)));
+            return '#' + [clamp(r), clamp(g), clamp(b)].map(x => x.toString(16).padStart(2, '0')).join('');
+        }
+
+        function shiftHex(hex, amount) {
+            const { r, g, b } = hexToRgb(hex);
+            return rgbToHex(r + amount, g + amount, b + amount);
+        }
+
+        function mixHexColors(hex1, hex2, ratio) {
+            const c1 = hexToRgb(hex1);
+            const c2 = hexToRgb(hex2);
+            const t = ratio / 100;
+            return rgbToHex(
+                c1.r + (c2.r - c1.r) * t,
+                c1.g + (c2.g - c1.g) * t,
+                c1.b + (c2.b - c1.b) * t
+            );
+        }
+
+        let audioCtx = null;
+        function beep(freq, type = 'sine', dur = 0.11, vol = 0.1) {
+            if (!state.audioOn) return;
+            try {
+                if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+                if (audioCtx.state === 'suspended') audioCtx.resume();
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = type;
+                osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+                gain.gain.setValueAtTime(vol, audioCtx.currentTime);
+                gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.stop(audioCtx.currentTime + dur);
+            } catch (e) {}
+        }
+
+        function soundSnip() {
+            beep(940, 'triangle', 0.08, 0.13);
+            setTimeout(() => beep(1420, 'sine', 0.09, 0.11), 50);
+        }
+
+        function soundChord() {
+            [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => {
+                setTimeout(() => beep(f, 'triangle', 0.2, 0.1), i * 65);
+            });
+        }
+
+        function soundRunwayGroove() {
+            if (!state.audioOn) return;
+            [130.81, 130.81, 155.56, 174.61, 196.0, 174.61, 155.56, 196.0].forEach((f, i) => {
+                setTimeout(() => {
+                    if (document.getElementById('runwayOverlay').classList.contains('active')) {
+                        beep(f, 'sawtooth', 0.15, 0.065);
+                    }
+                }, i * 230);
+            });
+        }
+
+        /* ====================================================================
+           4. RENDERIZADO SVG DEL FIGURÍN DE MODA Y2K (CURVAS SUAVES, CABELLO
+              RELLENO EN CORONILLA Y NUCA, Y ROPA PARAMÉTRICA 100% AJUSTADA)
+           ==================================================================== */
+        function buildTextureDef(id, fabric, baseHex) {
+            const light = shiftHex(baseHex, 65);
+            const dark = shiftHex(baseHex, -65);
+
+            if (fabric === 'satin') {
+                return `
+                    <linearGradient id="${id}" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="${dark}"/>
+                        <stop offset="32%" stop-color="${baseHex}"/>
+                        <stop offset="52%" stop-color="${light}"/>
+                        <stop offset="78%" stop-color="${baseHex}"/>
+                        <stop offset="100%" stop-color="${dark}"/>
+                    </linearGradient>
+                `;
+            }
+            if (fabric === 'vinyl') {
+                return `
+                    <linearGradient id="${id}" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="${dark}"/>
+                        <stop offset="28%" stop-color="${baseHex}"/>
+                        <stop offset="37%" stop-color="#ffffff"/>
+                        <stop offset="46%" stop-color="${baseHex}"/>
+                        <stop offset="100%" stop-color="${dark}"/>
+                    </linearGradient>
+                `;
+            }
+            if (fabric === 'denim') {
+                return `
+                    <pattern id="${id}" width="8" height="8" patternUnits="userSpaceOnUse">
+                        <rect width="8" height="8" fill="${baseHex}"/>
+                        <path d="M0 8L8 0M-2 2L2 -2M6 10L10 6" stroke="${light}" stroke-width="1.2" opacity="0.55"/>
+                        <path d="M0 0L8 8" stroke="${dark}" stroke-width="0.9" opacity="0.45"/>
+                    </pattern>
+                `;
+            }
+            if (fabric === 'velvet') {
+                return `
+                    <radialGradient id="${id}" cx="45%" cy="40%" r="65%">
+                        <stop offset="0%" stop-color="${light}"/>
+                        <stop offset="55%" stop-color="${baseHex}"/>
+                        <stop offset="100%" stop-color="${dark}"/>
+                    </radialGradient>
+                `;
+            }
+            if (fabric === 'plaid') {
+                return `
+                    <pattern id="${id}" width="16" height="16" patternUnits="userSpaceOnUse">
+                        <rect width="16" height="16" fill="${baseHex}"/>
+                        <rect x="0" y="0" width="8" height="16" fill="${light}" opacity="0.38"/>
+                        <rect x="0" y="0" width="16" height="8" fill="${dark}" opacity="0.32"/>
+                        <line x1="4" y1="0" x2="4" y2="16" stroke="#ffffff" stroke-width="1" opacity="0.7"/>
+                        <line x1="0" y1="12" x2="16" y2="12" stroke="#b8ff3b" stroke-width="1" opacity="0.75"/>
+                    </pattern>
+                `;
+            }
+            if (fabric === 'leopard') {
+                return `
+                    <pattern id="${id}" width="18" height="18" patternUnits="userSpaceOnUse">
+                        <rect width="18" height="18" fill="${baseHex}"/>
+                        <circle cx="5" cy="5" r="3.2" fill="${light}"/>
+                        <path d="M3,3 Q5,1 7,3 M3,7 Q6,9 8,6" stroke="${dark}" stroke-width="1.8" fill="none"/>
+                        <circle cx="13" cy="13" r="3.2" fill="${light}"/>
+                        <path d="M11,11 Q14,9 16,12 M11,15 Q13,17 16,14" stroke="${dark}" stroke-width="1.8" fill="none"/>
+                    </pattern>
+                `;
+            }
+            return `<linearGradient id="${id}"><stop offset="0%" stop-color="${baseHex}"/></linearGradient>`;
+        }
+
+        function renderModelSVG(look, ns = 'm') {
+            const m = look.model;
+            const isMale = m.gender === 'male';
+            const fullDress = isFullDressLook(look);
+            const topObj = PATTERNS.tops.find(t => t.id === look.topId) || PATTERNS.tops[0];
+            const botObj = PATTERNS.bottoms.find(b => b.id === look.bottomId) || PATTERNS.bottoms[0];
+
+            const topTexId = `${ns}_topTex`;
+            const botTexId = `${ns}_botTex`;
+            const skinLight = shiftHex(m.skinColor, 26);
+            const skinDark = shiftHex(m.skinColor, -34);
+            const hairLight = shiftHex(m.hairColor, 58);
+            const hairDark = shiftHex(m.hairColor, -55);
+
+            const accCol = look.accColor || '#b8ff3b';
+            const accLight = shiftHex(accCol, 60);
+            const accDark = shiftHex(accCol, -60);
+
+            // Centro anatómico y coordenadas paramétricas
+            const cx = 122;
+            const headCy = 70;
+            const headRx = isMale ? 22 : 22;
+            const headRy = isMale ? 26 : 26;
+
+            const neckTopY = 91;
+            const neckBotY = 113;
+            const neckHalfW = isMale ? 8 : 6.2;
+
+            const shFactor = m.shoulderWidth * (isMale ? 1.14 : 0.96);
+            const waFactor = m.waistWidth * (isMale ? 1.12 : 0.90);
+            const hiFactor = m.hipWidth * (isMale ? 0.94 : 1.08);
+            const tLen = m.torsoLength;
+            const lLen = m.legLength;
+
+            const shY = 117;
+            const bustY = shY + 22 * tLen;
+            const waistY = shY + 54 * tLen;
+            const hipY = waistY + 22 * tLen;
+            const crotchY = hipY + 11;
+            const kneeY = hipY + 86 * lLen;
+            const ankleY = hipY + 166 * lLen;
+            const footBotY = ankleY + 15;
+
+            const halfSh = 24 * shFactor;
+            const halfBust = (isMale ? 22 : 19) * shFactor;
+            const halfWaist = 13.5 * waFactor;
+            const halfHip = 25.5 * hiFactor;
+
+            const leftShX = cx - halfSh;
+            const rightShX = cx + halfSh;
+            const leftWaX = cx - halfWaist;
+            const rightWaX = cx + halfWaist;
+            const leftHipX = cx - halfHip;
+            const rightHipX = cx + halfHip;
+
+            // Función auxiliar de anchura del torso en cualquier altura Y (para que toda prenda envuelva el cuerpo sin que sobresalga nada)
+            function torsoHalfWidthAt(y) {
+                if (y <= shY) return halfSh;
+                if (y <= bustY) {
+                    const t = (y - shY) / Math.max(1, bustY - shY);
+                    return halfSh + (halfBust - halfSh) * t;
+                }
+                if (y <= waistY) {
+                    const t = (y - bustY) / Math.max(1, waistY - bustY);
+                    return halfBust + (halfWaist - halfBust) * t;
+                }
+                if (y <= hipY) {
+                    const t = (y - waistY) / Math.max(1, hipY - waistY);
+                    return halfWaist + (halfHip - halfWaist) * t;
+                }
+                return halfHip;
+            }
+
+            // Función auxiliar de anchura exterior de pierna en cualquier altura Y
+            function legOuterHalfWidthAt(y) {
+                if (y <= hipY) return halfHip;
+                if (y <= kneeY) {
+                    const t = (y - hipY) / Math.max(1, kneeY - hipY);
+                    return halfHip - (halfHip - 11.5 * hiFactor) * t;
+                }
+                const t = Math.min(1, (y - kneeY) / Math.max(1, ankleY - kneeY));
+                return (11.5 * hiFactor) - (11.5 * hiFactor - 7.8) * t;
+            }
+
+            // Manos y brazos estilizados con curvas suaves
+            const elbowY = shY + 34 * tLen;
+            const handY = shY + 67 * tLen;
+            const leftElbowX = leftShX - 11;
+            const rightElbowX = rightShX + 11;
+            const leftHandX = leftShX - 16;
+            const rightHandX = rightShX + 16;
+
+            const armsPath = `
+                M ${leftShX + 3},${shY - 1}
+                Q ${leftShX - 6},${shY + 4} ${leftElbowX - 4},${elbowY}
+                Q ${leftHandX - 4},${handY - 10} ${leftHandX - 3},${handY - 2}
+                Q ${leftHandX - 5},${handY + 6} ${leftHandX - 2},${handY + 10}
+                Q ${leftHandX},${handY + 12} ${leftHandX + 1},${handY + 8}
+                Q ${leftHandX + 4},${handY + 11} ${leftHandX + 5},${handY + 5}
+                Q ${leftHandX + 9},${handY + 2} ${leftHandX + 5},${handY - 3}
+                Q ${leftElbowX + 4},${elbowY + 2} ${leftShX + 9},${shY + 15} Z
+                M ${rightShX - 3},${shY - 1}
+                Q ${rightShX + 6},${shY + 4} ${rightElbowX + 4},${elbowY}
+                Q ${rightHandX + 4},${handY - 10} ${rightHandX + 3},${handY - 2}
+                Q ${rightHandX + 5},${handY + 6} ${rightHandX + 2},${handY + 10}
+                Q ${rightHandX},${handY + 12} ${rightHandX - 1},${handY + 8}
+                Q ${rightHandX - 4},${handY + 11} ${rightHandX - 5},${handY + 5}
+                Q ${rightHandX - 9},${handY + 2} ${rightHandX - 5},${handY - 3}
+                Q ${rightElbowX - 4},${elbowY + 2} ${rightShX - 9},${shY + 15} Z
+            `;
+
+            // Torso orgánico con curvas Bezier suaves (trapecio, pecho, cintura, caderas)
+            const bodyTorsoPath = `
+                M ${cx - neckHalfW},${neckBotY - 2}
+                Q ${leftShX + 5},${shY - 3} ${leftShX},${shY + 4}
+                C ${leftShX - 1},${bustY} ${cx - halfBust},${bustY + 5} ${leftWaX},${waistY}
+                C ${leftWaX - 2},${waistY + 9} ${leftHipX - 2},${hipY - 6} ${leftHipX},${hipY + 4}
+                L ${rightHipX},${hipY + 4}
+                C ${rightHipX + 2},${hipY - 6} ${rightWaX + 2},${waistY + 9} ${rightWaX},${waistY}
+                C ${cx + halfBust},${bustY + 5} ${rightShX + 1},${bustY} ${rightShX},${shY + 4}
+                Q ${rightShX - 5},${shY - 3} ${cx + neckHalfW},${neckBotY - 2}
+                Z
+            `;
+
+            // Piernas orgánicas estilizadas (muslo curvo, rodilla, pantorrilla, tobillo)
+            const leftThighOut = leftHipX;
+            const leftKneeOut = cx - 12.5 * hiFactor;
+            const leftAnkleOut = cx - 9.2;
+            const leftAnkleIn = cx - 3.2;
+            const leftKneeIn = cx - 3.5;
+
+            const rightThighOut = rightHipX;
+            const rightKneeOut = cx + 12.5 * hiFactor;
+            const rightAnkleOut = cx + 9.2;
+            const rightAnkleIn = cx + 3.2;
+            const rightKneeIn = cx + 3.5;
+
+            const legsPath = `
+                M ${leftThighOut},${hipY + 1}
+                C ${leftThighOut - 2},${hipY + 34 * lLen} ${leftKneeOut - 2},${kneeY - 14} ${leftKneeOut},${kneeY}
+                C ${leftKneeOut - 2},${kneeY + 26 * lLen} ${leftAnkleOut - 1},${ankleY - 18} ${leftAnkleOut},${ankleY}
+                L ${leftAnkleOut - 2},${footBotY}
+                L ${leftAnkleIn + 1},${footBotY}
+                L ${leftAnkleIn},${ankleY}
+                C ${leftAnkleIn + 1},${kneeY + 26 * lLen} ${leftKneeIn + 1},${kneeY} ${leftKneeIn},${kneeY}
+                C ${leftKneeIn + 1},${hipY + 34 * lLen} ${cx - 1.5},${crotchY + 4} ${cx},${crotchY}
+                C ${cx + 1.5},${crotchY + 4} ${rightKneeIn - 1},${hipY + 34 * lLen} ${rightKneeIn},${kneeY}
+                C ${rightKneeIn - 1},${kneeY} ${rightAnkleIn - 1},${kneeY + 26 * lLen} ${rightAnkleIn},${ankleY}
+                L ${rightAnkleIn - 1},${footBotY}
+                L ${rightAnkleOut + 2},${footBotY}
+                L ${rightAnkleOut},${ankleY}
+                C ${rightAnkleOut + 1},${ankleY - 18} ${rightKneeOut + 2},${kneeY + 26 * lLen} ${rightKneeOut},${kneeY}
+                C ${rightKneeOut + 2},${kneeY - 14} ${rightThighOut + 2},${hipY + 34 * lLen} ${rightThighOut},${hipY + 1}
+                Z
+            `;
+
+            // ================================================================
+            // CONSTRUCCIÓN PARAMÉTRICA DE LAS PRENDAS (100% ENVOLVENTES)
+            // ================================================================
+            const pad = 2.6; // Margen de holgura garantizado para que jamás sobresalga piel ni cadera
+            let garmentsMarkup = '';
+
+            if (fullDress) {
+                const dTrim = look.bottomTrim;
+                const hemY = dTrim === 'crop'
+                    ? hipY + 32 * lLen
+                    : (dTrim === 'diag' ? hipY + 84 * lLen : hipY + 72 * lLen);
+                const hemHalfW = Math.max(halfHip + 12 * hiFactor, legOuterHalfWidthAt(hemY) + 12);
+
+                const dressLeftTopX = dTrim === 'diag' ? rightShX - 14 : leftShX + 3;
+                const dressRightTopX = dTrim === 'diag' ? leftShX + 14 : rightShX - 3;
+                const leftHemY = dTrim === 'diag' ? hemY + 14 : hemY;
+                const rightHemY = dTrim === 'diag' ? hemY - 14 : hemY;
+
+                const cutOutNotch = dTrim === 'cutout'
+                    ? `L ${rightWaX + pad},${waistY + 4} Q ${cx + 6},${waistY} ${rightWaX + pad},${waistY - 5}`
+                    : '';
+
+                garmentsMarkup = `
+                    <path d="
+                        M ${leftShX + 5},${shY - 1}
+                        L ${cx - 6},${shY + 12}
+                        L ${rightShX - 5},${shY + 4}
+                        C ${cx + halfBust + pad},${bustY + 5} ${rightWaX + pad},${waistY - 5} ${rightWaX + pad},${waistY}
+                        ${cutOutNotch}
+                        C ${rightWaX + pad + 2},${waistY + 10} ${rightHipX + pad + 3},${hipY - 4} ${cx + hemHalfW},${rightHemY}
+                        L ${cx - hemHalfW},${leftHemY}
+                        C ${leftHipX - pad - 3},${hipY - 4} ${leftWaX - pad - 2},${waistY + 10} ${leftWaX - pad},${waistY}
+                        C ${leftWaX - pad},${waistY - 5} ${cx - halfBust - pad},${bustY + 5} ${leftShX + 5},${shY - 1}
+                        Z"
+                        fill="url(#${topTexId})" stroke="#22063d" stroke-width="2" stroke-linejoin="round"/>
+                `;
+            } else {
+                // 1. Prenda Inferior (siempre cubre desde cintura hasta caderas con holgura)
+                const bTrim = look.bottomTrim;
+                const botTopY = waistY - 1;
+                const wTopHalf = halfWaist + pad;
+                const hMidHalf = halfHip + pad + 1.2;
+
+                let botPath = '';
+                if (botObj.id === 'pleated_skirt') {
+                    const skHemY = bTrim === 'crop'
+                        ? hipY + 14 * lLen
+                        : (bTrim === 'diag' ? hipY + 48 * lLen : hipY + 38 * lLen);
+                    const skHemHalf = hMidHalf + 11 * hiFactor;
+                    const leftHemY = bTrim === 'diag' ? skHemY + 11 : skHemY;
+                    const rightHemY = bTrim === 'diag' ? skHemY - 8 : skHemY;
+
+                    const slit = bTrim === 'cutout'
+                        ? `L ${cx + 6},${skHemY} L ${cx},${hipY + 8} L ${cx - 6},${skHemY}`
+                        : '';
+
+                    botPath = `
+                        M ${cx - wTopHalf},${botTopY}
+                        L ${cx + wTopHalf},${botTopY}
+                        C ${cx + wTopHalf + 3},${waistY + 9} ${cx + hMidHalf},${hipY - 4} ${cx + skHemHalf},${rightHemY}
+                        ${slit}
+                        L ${cx - skHemHalf},${leftHemY}
+                        C ${cx - hMidHalf},${hipY - 4} ${cx - wTopHalf - 3},${waistY + 9} ${cx - wTopHalf},${botTopY}
+                        Z
+                    `;
+                } else {
+                    // Pantalón Campana o Cargo Paracaídas (ajustado a caderas y piernas)
+                    const pHemY = bTrim === 'crop'
+                        ? kneeY + 18 * lLen
+                        : (bTrim === 'cutout' ? hipY + 26 * lLen : ankleY + 3);
+                    const flareExtra = botObj.id === 'cargo_parachute'
+                        ? 10 * hiFactor
+                        : (bTrim === 'normal' ? 11 * hiFactor : 3.5);
+                    const legOutAtHem = legOuterHalfWidthAt(pHemY) + pad + flareExtra;
+
+                    const leftHemY = bTrim === 'diag' ? hipY + 36 * lLen : pHemY;
+                    const leftLegOut = bTrim === 'diag' ? legOuterHalfWidthAt(leftHemY) + pad + 4 : legOutAtHem;
+
+                    botPath = `
+                        M ${cx - wTopHalf},${botTopY}
+                        L ${cx + wTopHalf},${botTopY}
+                        C ${cx + wTopHalf + 3},${waistY + 9} ${cx + hMidHalf},${hipY - 5} ${cx + hMidHalf},${hipY + 3}
+                        L ${cx + legOutAtHem},${pHemY}
+                        L ${cx + 2.2},${pHemY}
+                        L ${cx},${crotchY + 2}
+                        L ${cx - 2.2},${leftHemY}
+                        L ${cx - leftLegOut},${leftHemY}
+                        L ${cx - hMidHalf},${hipY + 3}
+                        C ${cx - hMidHalf},${hipY - 5} ${cx - wTopHalf - 3},${waistY + 9} ${cx - wTopHalf},${botTopY}
+                        Z
+                    `;
+                }
+
+                // 2. Prenda Superior (envuelve exactamente los hombros, pecho y cintura del maniquí)
+                const tTrim = look.topTrim;
+                const topHemY = tTrim === 'crop'
+                    ? bustY + 13 * tLen
+                    : (tTrim === 'diag' ? waistY + 4 : waistY + 1);
+                const leftHemY = tTrim === 'diag' ? bustY + 15 * tLen : topHemY;
+                const rightHemY = topHemY;
+
+                const hemLeftHalf = torsoHalfWidthAt(leftHemY) + pad;
+                const hemRightHalf = torsoHalfWidthAt(rightHemY) + pad;
+                const bustRightHalf = halfBust + pad;
+                const bustLeftHalf = halfBust + pad;
+
+                let topPath = '';
+                if (topObj.id === 'plush_jacket' && tTrim !== 'cutout') {
+                    // Con mangas ajustadas a los brazos del maniquí
+                    const cuffY = tTrim === 'crop' ? elbowY + 14 * tLen : handY - 5;
+                    const lCuffX = tTrim === 'crop' ? leftElbowX : leftHandX;
+                    const rCuffX = tTrim === 'crop' ? rightElbowX : rightHandX;
+
+                    topPath = `
+                        M ${leftShX + 2},${shY - 2}
+                        L ${rightShX - 2},${shY - 2}
+                        L ${rCuffX + 4},${cuffY}
+                        L ${rCuffX - 5},${cuffY + 2}
+                        L ${cx + bustRightHalf},${bustY + 4}
+                        L ${cx + hemRightHalf},${rightHemY}
+                        L ${cx - hemLeftHalf},${leftHemY}
+                        L ${cx - bustLeftHalf},${bustY + 4}
+                        L ${lCuffX + 5},${cuffY + 2}
+                        L ${lCuffX - 4},${cuffY}
+                        Z
+                    `;
+                } else if (topObj.id === 'cyber_mesh' && tTrim !== 'cutout') {
+                    // Manga corta adaptada al brazo
+                    topPath = `
+                        M ${leftShX + 2},${shY - 1}
+                        Q ${cx},${shY + 10} ${rightShX - 2},${shY - 1}
+                        L ${rightElbowX + 3},${elbowY - 4}
+                        L ${rightElbowX - 5},${elbowY}
+                        L ${cx + bustRightHalf},${bustY + 2}
+                        L ${cx + hemRightHalf},${rightHemY}
+                        L ${cx - hemLeftHalf},${leftHemY}
+                        L ${cx - bustLeftHalf},${bustY + 2}
+                        L ${leftElbowX + 5},${elbowY}
+                        L ${leftElbowX - 3},${elbowY - 4}
+                        Z
+                    `;
+                } else if (topObj.id === 'asym_shoulder') {
+                    // Un hombro cubierto y escote diagonal
+                    const peakBot = tTrim === 'cutout'
+                        ? `L ${cx + 6},${rightHemY} L ${cx},${rightHemY - 12} L ${cx - 6},${leftHemY}`
+                        : '';
+                    topPath = `
+                        M ${leftShX + 3},${shY - 1}
+                        L ${cx - 4},${shY - 1}
+                        L ${rightShX - 2},${shY + 12}
+                        C ${cx + bustRightHalf},${bustY + 5} ${cx + hemRightHalf},${rightHemY - 4} ${cx + hemRightHalf},${rightHemY}
+                        ${peakBot}
+                        L ${cx - hemLeftHalf},${leftHemY}
+                        C ${cx - hemLeftHalf},${leftHemY - 4} ${cx - bustLeftHalf},${bustY + 5} ${leftShX + 3},${shY - 1}
+                        Z
+                    `;
+                } else {
+                    // Top Halter Mariposa / Chaleco
+                    const pointBot = tTrim === 'cutout'
+                        ? `L ${cx},${rightHemY + 11}`
+                        : '';
+                    topPath = `
+                        M ${cx - 11},${shY - 1}
+                        L ${cx - 5},${shY - 1}
+                        L ${cx},${shY + 14}
+                        L ${cx + 5},${shY - 1}
+                        L ${cx + 11},${shY - 1}
+                        C ${cx + bustRightHalf},${bustY + 3} ${cx + hemRightHalf},${rightHemY - 4} ${cx + hemRightHalf},${rightHemY}
+                        ${pointBot}
+                        L ${cx - hemLeftHalf},${leftHemY}
+                        C ${cx - hemLeftHalf},${leftHemY - 4} ${cx - bustLeftHalf},${bustY + 3} ${cx - 11},${shY - 1}
+                        Z
+                    `;
+                }
+
+                garmentsMarkup = `
+                    <path d="${botPath}" fill="url(#${botTexId})" stroke="#22063d" stroke-width="2" stroke-linejoin="round"/>
+                    <path d="${topPath}" fill="url(#${topTexId})" stroke="#22063d" stroke-width="2" stroke-linejoin="round"/>
+                `;
+            }
+
+            // Cinturón paramétrico ajustado al ancho exacto de cintura
+            const beltHalfW = halfWaist + pad + 0.5;
+            let beltMarkup = '';
+            if (look.acc.belts === 'chain') {
+                beltMarkup = `
+                    <path d="M ${cx - beltHalfW},${waistY} Q ${cx},${waistY + 9} ${cx + beltHalfW},${waistY}"
+                          stroke="${accCol}" stroke-width="4" stroke-dasharray="5 2" fill="none"/>
+                    <circle cx="${cx}" cy="${waistY + 5}" r="4.2" fill="#b8ff3b" stroke="#22063d" stroke-width="1.3"/>
+                `;
+            } else if (look.acc.belts === 'butterfly') {
+                beltMarkup = `
+                    <line x1="${cx - beltHalfW}" y1="${waistY}" x2="${cx + beltHalfW}" y2="${waistY}" stroke="${accDark}" stroke-width="4.2"/>
+                    <polygon points="${cx - 11},${waistY - 7} ${cx},${waistY} ${cx - 11},${waistY + 7}" fill="${accCol}" stroke="#ffffff" stroke-width="1.2"/>
+                    <polygon points="${cx + 11},${waistY - 7} ${cx},${waistY} ${cx + 11},${waistY + 7}" fill="${accCol}" stroke="#ffffff" stroke-width="1.2"/>
+                `;
+            }
+
+            // Botas Plataforma / Zapatillas Chunky ajustadas a las pantorrillas y pies
+            let shoesMarkup = '';
+            if (look.acc.shoes === 'platforms') {
+                const bootTopY = ankleY - 22;
+                shoesMarkup = `
+                    <path d="M ${leftAnkleOut - 2},${bootTopY} L ${leftAnkleIn + 1.5},${bootTopY} L ${leftAnkleIn + 2},${footBotY} L ${leftAnkleOut - 4},${footBotY} Z"
+                          fill="${accCol}" stroke="#22063d" stroke-width="1.9"/>
+                    <rect x="${leftAnkleOut - 4.5}" y="${footBotY - 10}" width="${(leftAnkleIn - leftAnkleOut) + 7}" height="10" rx="3" fill="#ffffff" stroke="#22063d" stroke-width="1.5"/>
+
+                    <path d="M ${rightAnkleIn - 1.5},${bootTopY} L ${rightAnkleOut + 2},${bootTopY} L ${rightAnkleOut + 4},${footBotY} L ${rightAnkleIn - 2},${footBotY} Z"
+                          fill="${accCol}" stroke="#22063d" stroke-width="1.9"/>
+                    <rect x="${rightAnkleIn - 2.5}" y="${footBotY - 10}" width="${(rightAnkleOut - rightAnkleIn) + 7}" height="10" rx="3" fill="#ffffff" stroke="#22063d" stroke-width="1.5"/>
+                `;
+            } else {
+                shoesMarkup = `
+                    <rect x="${leftAnkleOut - 4}" y="${footBotY - 13}" width="${(leftAnkleIn - leftAnkleOut) + 6.5}" height="13" rx="4" fill="${accCol}" stroke="#22063d" stroke-width="1.8"/>
+                    <rect x="${rightAnkleIn - 2.5}" y="${footBotY - 13}" width="${(rightAnkleOut - rightAnkleIn) + 6.5}" height="13" rx="4" fill="${accCol}" stroke="#22063d" stroke-width="1.8"/>
+                `;
+            }
+
+            // Bolsos protagonistas XL colgados de la mano derecha
+            const bx = rightHandX;
+            const by = handY;
+            let bagMarkup = '';
+            if (look.acc.bags === 'baguette') {
+                bagMarkup = `
+                    <path d="M ${bx},${by} C ${bx},${by - 18} ${bx + 22},${by - 18} ${bx + 22},${by + 4}" stroke="${accDark}" stroke-width="3" fill="none"/>
+                    <rect x="${bx - 10}" y="${by + 3}" width="46" height="25" rx="10" fill="${accCol}" stroke="#ffffff" stroke-width="2"/>
+                    <rect x="${bx + 8}" y="${by + 10}" width="10" height="9" rx="2" fill="#b8ff3b" stroke="#22063d" stroke-width="1.2"/>
+                `;
+            } else if (look.acc.bags === 'heartbag') {
+                bagMarkup = `
+                    <path d="M ${bx},${by} Q ${bx + 12},${by - 15} ${bx + 18},${by + 6}" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="3 2" fill="none"/>
+                    <path d="M ${bx + 13},${by + 9} C ${bx + 1},${by - 4} ${bx - 17},${by + 11} ${bx + 13},${by + 40} C ${bx + 43},${by + 11} ${bx + 25},${by - 4} ${bx + 13},${by + 9} Z"
+                          fill="${accCol}" stroke="#ffffff" stroke-width="2.2"/>
+                    <circle cx="${bx + 13}" cy="${by + 19}" r="4.2" fill="${accLight}"/>
+                `;
+            } else if (look.acc.bags === 'cyberpack') {
+                bagMarkup = `
+                    <path d="M ${bx},${by} L ${bx + 13},${by + 10}" stroke="#b8ff3b" stroke-width="3"/>
+                    <rect x="${bx - 6}" y="${by + 8}" width="38" height="40" rx="11" fill="${accCol}" stroke="#22063d" stroke-width="2.2"/>
+                    <rect x="${bx}" y="${by + 23}" width="26" height="16" rx="5" fill="${accLight}" stroke="#22063d" stroke-width="1.5"/>
+                    <circle cx="${bx + 13}" cy="${by + 31}" r="3.2" fill="#ff4fa3"/>
+                `;
+            }
+
+            // Facciones del rostro
+            const eyeRx = (isMale ? 4.7 : 5.1) * m.eyeSize;
+            const eyeRy = (m.eyeStyle === 'round' ? 4.6 : (m.eyeStyle === 'sharp' ? 2.6 : 3.8)) * m.eyeSize;
+            const eyeY = 69;
+            const leftEyeX = cx - 10;
+            const rightEyeX = cx + 10;
+            const facePath = `M ${cx},${headCy-headRy} C ${cx+headRx},${headCy-headRy} ${cx+headRx+2},${headCy-4} ${cx+headRx-1},${headCy+7} Q ${cx+headRx-3},${headCy+17} ${cx+7},${headCy+23} Q ${cx},${headCy+28} ${cx-7},${headCy+23} Q ${cx-headRx+3},${headCy+17} ${cx-headRx+1},${headCy+7} C ${cx-headRx-2},${headCy-4} ${cx-headRx},${headCy-headRy} ${cx},${headCy-headRy} Z`;
+            const eyesMarkup = [leftEyeX,rightEyeX].map((x,i)=>{
+                const w=Math.min(7.5,eyeRx), h=eyeRy, d=i===0?-1:1;
+                const shape=`M ${x-w},${eyeY} Q ${x},${eyeY-2*h} ${x+w},${eyeY} Q ${x},${eyeY+1.65*h} ${x-w},${eyeY} Z`;
+                return `<clipPath id="${ns}_eye${i}"><path d="${shape}"/></clipPath>
+                <path d="${shape}" fill="#fff9fa" stroke="#482237" stroke-width="0.9"/>
+                <g clip-path="url(#${ns}_eye${i})"><ellipse cx="${x}" cy="${eyeY}" rx="${h*.78}" ry="${h*1.03}" fill="url(#${ns}_iris)"/><ellipse cx="${x}" cy="${eyeY}" rx="${h*.40}" ry="${h*.73}" fill="#20142b"/><circle cx="${x-1.25}" cy="${eyeY-1.4}" r="1.15" fill="white"/><circle cx="${x+1.1}" cy="${eyeY+1.2}" r=".5" fill="white"/></g>
+                <path d="M ${x-w},${eyeY} Q ${x},${eyeY-2*h} ${x+w},${eyeY}" fill="none" stroke="#29152e" stroke-width="${isMale?1.2:1.75}" stroke-linecap="round"/>
+                ${!isMale?`<path d="M ${x+d*w},${eyeY} q ${d*2},-1 ${d*3},-3 M ${x+d*(w-1.4)},${eyeY-1} l ${d*2},-3" fill="none" stroke="#29152e" stroke-width="1" stroke-linecap="round"/>`:''}`;
+            }).join('');
+
+            const lashMarkup = (!isMale && m.eyeStyle !== 'sharp') ? `
+                <path d="M ${leftEyeX - eyeRx - 1},${eyeY - 1} L ${leftEyeX - eyeRx - 3.2},${eyeY - 4.2}" stroke="#22063d" stroke-width="1.4"/>
+                <path d="M ${rightEyeX + eyeRx + 1},${eyeY - 1} L ${rightEyeX + eyeRx + 3.2},${eyeY - 4.2}" stroke="#22063d" stroke-width="1.4"/>
+            ` : '';
+
+            const browStroke = m.browStyle === 'bold' ? (isMale ? 3.3 : 2.7) : (isMale ? 2.2 : 1.7);
+            const browMarkup = m.browStyle === 'straight'
+                ? `
+                    <line x1="${cx - 14}" y1="62" x2="${cx - 4}" y2="62" stroke="${hairDark}" stroke-width="${browStroke}" stroke-linecap="round"/>
+                    <line x1="${cx + 4}" y1="62" x2="${cx + 14}" y2="62" stroke="${hairDark}" stroke-width="${browStroke}" stroke-linecap="round"/>
+                `
+                : `
+                    <path d="M ${cx - 14},63 Q ${cx - 9},58 ${cx - 4},62" stroke="${hairDark}" stroke-width="${browStroke}" fill="none" stroke-linecap="round"/>
+                    <path d="M ${cx + 4},62 Q ${cx + 9},58 ${cx + 14},63" stroke="${hairDark}" stroke-width="${browStroke}" fill="none" stroke-linecap="round"/>
+                `;
+
+            const noseLen = 5 * m.noseSize;
+            const noseMarkup = `
+                <path d="M ${cx},70 Q ${cx - 0.8},${70 + noseLen * 0.65} ${cx - 2},${70 + noseLen}"
+                      stroke="${skinDark}" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                <path d="M ${cx - 2},${70 + noseLen} Q ${cx},${71 + noseLen} ${cx + 2},${70 + noseLen}"
+                      stroke="${skinDark}" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+                <circle cx="${cx - 2}" cy="${70 + noseLen}" r="0.7" fill="${skinDark}"/>
+                <circle cx="${cx + 2}" cy="${70 + noseLen}" r="0.7" fill="${skinDark}"/>
+            `;
+
+            const lipW = (isMale ? 5.2 : 6.2) * m.lipSize;
+            const lipH = (m.lipStyle === 'gloss' ? 4.4 : 2.8) * m.lipSize;
+            const lipFill = m.lipStyle === 'gloss'
+                ? '#ff4fa3'
+                : (isMale ? '#b56558' : '#e0527c');
+
+            const mouthMarkup = m.lipStyle === 'neutral'
+                ? `<path d="M ${cx - lipW},84 Q ${cx},85.5 ${cx + lipW},84"
+                         stroke="${skinDark}" stroke-width="2" fill="none" stroke-linecap="round"/>`
+                : `
+                    <path d="M ${cx - lipW},83
+                             Q ${cx - lipW * 0.42},${81.5 - lipH * 0.15} ${cx},83.7
+                             Q ${cx + lipW * 0.42},${81.5 - lipH * 0.15} ${cx + lipW},83
+                             Q ${cx},${83 + lipH} ${cx - lipW},83 Z"
+                          fill="${lipFill}" stroke="#8a0048" stroke-width="1.1"/>
+                    <path d="M ${cx - lipW * 0.52},84
+                             Q ${cx},${83 + lipH * 0.38} ${cx + lipW * 0.52},84"
+                          stroke="#fff0f8" stroke-width="0.9" fill="none" opacity="0.9"/>
+                    ${m.lipStyle === 'gloss'
+                        ? `<path d="M ${cx - lipW * 0.55},82.8 Q ${cx - 1},81.5 ${cx + 1},82.6"
+                                 stroke="#ffffff" stroke-width="1.3" fill="none" stroke-linecap="round"/>`
+                        : ''}
+                `;
+
+            // ================================================================
+            // PEINADOS COMPLETOS CON CORONILLA, SIENES Y NUCA RELLENAS
+            // ================================================================
+            // Casco craneal superior y lateral común que cubre toda la parte alta y trasera de la cabeza sin dejar huecos
+            const cranialCapBase = `
+                M ${cx - headRx - 2},${headCy + 2}
+                C ${cx - headRx - 5},${headCy - 18} ${cx - 14},${headCy - headRy - 8} ${cx},${headCy - headRy - 8}
+                C ${cx + 14},${headCy - headRy - 8} ${cx + headRx + 5},${headCy - 18} ${cx + headRx + 2},${headCy + 2}
+                C ${cx + headRx + 1},${headCy - 10} ${cx + 10},${headCy - 16} ${cx},${headCy - 13}
+                C ${cx - 10},${headCy - 16} ${cx - headRx - 1},${headCy - 10} ${cx - headRx - 2},${headCy + 2}
+                Z
+            `;
+
+            let backHairMarkup = '';
+            let frontHairMarkup = '';
+
+            if (m.hairstyle === 'high_ponytail') {
+                // Nuca rellena detrás del cuello y cabeza + coleta alta con volumen
+                backHairMarkup = `
+                    <path d="M ${cx - headRx - 2},${headCy - 4}
+                             C ${cx - headRx - 6},${headCy - 22} ${cx + headRx + 6},${headCy - 22} ${cx + headRx + 2},${headCy - 4}
+                             L ${cx + 18},112 Q ${cx},118 ${cx - 18},112 Z"
+                          fill="url(#${ns}_hair)" stroke="#22063d" stroke-width="1.8"/>
+                    <path d="M ${cx + 4},${headCy - headRy - 4}
+                             C ${cx + 34},${headCy - headRy - 20} ${cx + 52},${headCy + 4} ${cx + 44},${headCy + 46}
+                             C ${cx + 34},${headCy + 34} ${cx + 28},${headCy + 6} ${cx + 14},${headCy - 14} Z"
+                          fill="url(#${ns}_hair)" stroke="#22063d" stroke-width="1.8"/>
+                    <circle cx="${cx + 10}" cy="${headCy - headRy - 4}" r="5.5" fill="#b8ff3b" stroke="#22063d" stroke-width="1.5"/>
+                `;
+                frontHairMarkup = `
+                    <path d="${cranialCapBase}" fill="url(#${ns}_hair)" stroke="#22063d" stroke-width="1.7"/>
+                `;
+            } else if (m.hairstyle === 'straight_bangs') {
+                backHairMarkup = `
+                    <path d="M ${cx - headRx - 3},${headCy - 4}
+                             C ${cx - headRx - 6},${headCy - 24} ${cx + headRx + 6},${headCy - 24} ${cx + headRx + 3},${headCy - 4}
+                             L ${cx + 27},176 L ${cx - 27},176 Z"
+                          fill="url(#${ns}_hair)" stroke="#22063d" stroke-width="1.8"/>
+                `;
+                frontHairMarkup = `
+                    <path d="M ${cx - headRx - 2},${headCy + 3}
+                             C ${cx - headRx - 5},${headCy - 18} ${cx - 14},${headCy - headRy - 8} ${cx},${headCy - headRy - 8}
+                             C ${cx + 14},${headCy - headRy - 8} ${cx + headRx + 5},${headCy - 18} ${cx + headRx + 2},${headCy + 3}
+                             L ${cx + 14},${headCy - 9} L ${cx},${headCy - 7} L ${cx - 14},${headCy - 9} Z"
+                          fill="url(#${ns}_hair)" stroke="#22063d" stroke-width="1.7"/>
+                `;
+            } else if (m.hairstyle === 'space_buns') {
+                backHairMarkup = `
+                    <path d="M ${cx - headRx - 2},${headCy - 4}
+                             C ${cx - headRx - 6},${headCy - 22} ${cx + headRx + 6},${headCy - 22} ${cx + headRx + 2},${headCy - 4}
+                             L ${cx + 22},126 L ${cx - 22},126 Z"
+                          fill="url(#${ns}_hair)" stroke="#22063d" stroke-width="1.8"/>
+                    <circle cx="${cx - 22}" cy="${headCy - headRy - 2}" r="12.5" fill="url(#${ns}_hair)" stroke="#22063d" stroke-width="1.8"/>
+                    <circle cx="${cx + 22}" cy="${headCy - headRy - 2}" r="12.5" fill="url(#${ns}_hair)" stroke="#22063d" stroke-width="1.8"/>
+                `;
+                frontHairMarkup = `
+                    <path d="${cranialCapBase}" fill="url(#${ns}_hair)" stroke="#22063d" stroke-width="1.7"/>
+                `;
+            } else if (m.hairstyle === 'spiky_gel') {
+                // Nuca corta recortada + coronilla con mechones spiky Y2K rellenos
+                backHairMarkup = `
+                    <path d="M ${cx - headRx - 1},${headCy}
+                             C ${cx - headRx - 4},${headCy - 22} ${cx + headRx + 4},${headCy - 22} ${cx + headRx + 1},${headCy}
+                             L ${cx + 14},104 L ${cx - 14},104 Z"
+                          fill="url(#${ns}_hair)" stroke="#22063d" stroke-width="1.7"/>
+                `;
+                frontHairMarkup = `
+                    <path d="M ${cx - headRx - 1},${headCy + 2}
+                             L ${cx - headRx - 4},${headCy - 14}
+                             L ${cx - 15},${headCy - 15}
+                             L ${cx - 12},${headCy - headRy - 11}
+                             L ${cx - 3},${headCy - 18}
+                             L ${cx + 2},${headCy - headRy - 13}
+                             L ${cx + 9},${headCy - 18}
+                             L ${cx + 16},${headCy - headRy - 9}
+                             L ${cx + 18},${headCy - 14}
+                             L ${cx + headRx + 4},${headCy - 12}
+                             L ${cx + headRx + 1},${headCy + 2}
+                             C ${cx + headRx},${headCy - 10} ${cx + 10},${headCy - 15} ${cx},${headCy - 13}
+                             C ${cx - 10},${headCy - 15} ${cx - headRx},${headCy - 10} ${cx - headRx - 1},${headCy + 2}
+                             Z"
+                          fill="url(#${ns}_hair)" stroke="#22063d" stroke-width="1.7" stroke-linejoin="round"/>
+                `;
+            } else {
+                // Melena media capeada con volumen en coronilla y nuca
+                backHairMarkup = `
+                    <path d="M ${cx - headRx - 3},${headCy - 4}
+                             C ${cx - headRx - 7},${headCy - 24} ${cx + headRx + 7},${headCy - 24} ${cx + headRx + 3},${headCy - 4}
+                             Q ${cx + 31},106 ${cx + 26},134 L ${cx - 26},134 Q ${cx - 31},106 ${cx - headRx - 3},${headCy - 4} Z"
+                          fill="url(#${ns}_hair)" stroke="#22063d" stroke-width="1.8"/>
+                `;
+                frontHairMarkup = `
+                    <path d="${cranialCapBase}" fill="url(#${ns}_hair)" stroke="#22063d" stroke-width="1.7"/>
+                `;
+            }
+
+            // Reflejos y mechones individuales, recortados al contorno de cada peinado.
+            const hairLinesRaw = Array.from({length:7},(_,i)=>{
+                const x=cx-21+i*7;
+                return `<path d="M ${cx+3},39 Q ${x},44 ${x},65" stroke="${i%2?hairDark:hairLight}" stroke-width="${i%2?.8:1.7}" opacity="${i%2?.45:.65}" fill="none" stroke-linecap="round"/>`;
+            }).join('');
+            const hairClip = frontHairMarkup.replace(/fill="[^"]*"/g,'fill="white"').replace(/stroke="[^"]*"/g,'stroke="none"');
+            const hairLines = `<clipPath id="${ns}_hairclip">${hairClip}</clipPath><g clip-path="url(#${ns}_hairclip)">${hairLinesRaw}</g>`;
+            let rearStrands='';
+            if(m.hairstyle==='high_ponytail') rearStrands=[0,5,10].map(i=>`<path d="M ${cx+15+i},43 Q ${cx+40+i},55 ${cx+37+i},102" stroke="${hairLight}" stroke-width="1.7" opacity=".55" fill="none"/>`).join('');
+            else if(m.hairstyle==='space_buns') rearStrands=[-1,1].map(d=>`<path d="M ${cx+d*22-8},45 Q ${cx+d*22},30 ${cx+d*22+8},45 Q ${cx+d*22},53 ${cx+d*22-5},44" fill="none" stroke="${hairLight}" stroke-width="1.6" opacity=".65"/>`).join('');
+            else if(m.hairstyle!=='spiky_gel') rearStrands=[-1,1].map(d=>[0,4,8].map(i=>`<path d="M ${cx+d*(19+i)},66 Q ${cx+d*(26+i)},105 ${cx+d*(22+i)},${m.hairstyle==='straight_bangs'?173:132}" fill="none" stroke="${hairLight}" stroke-width="1.4" opacity=".5"/>`).join('')).join('');
+            rearStrands = `<clipPath id="${ns}_rearclip">${backHairMarkup.replace(/fill="[^"]*"/g,'fill="white"').replace(/stroke="[^"]*"/g,'stroke="none"')}</clipPath><g clip-path="url(#${ns}_rearclip)">${rearStrands}</g>`;
+            // Gargantilla o visera 2000
+            let headNeckAccMarkup = '';
+            if (look.acc.headneck === 'choker') {
+                headNeckAccMarkup = `
+                    <line x1="${cx - neckHalfW - 0.5}" y1="101" x2="${cx + neckHalfW + 0.5}" y2="101" stroke="${accCol}" stroke-width="4"/>
+                    <circle cx="${cx}" cy="105" r="3.6" fill="#ffffff" stroke="#22063d" stroke-width="1.2"/>
+                `;
+            } else if (look.acc.headneck === 'cap') {
+                headNeckAccMarkup = `
+                    <path d="M ${cx - headRx - 1},${headCy - 14} Q ${cx},${headCy - headRy - 9} ${cx + headRx + 1},${headCy - 14} Z"
+                          fill="${accCol}" stroke="#22063d" stroke-width="1.8"/>
+                    <path d="M ${cx - 16},${headCy - 15} L ${cx + 34},${headCy - 11} L ${cx + 18},${headCy - 9} Z"
+                          fill="${accLight}" stroke="#22063d" stroke-width="1.6"/>
+                `;
+            }
+
+            // Gafas encajadas exactamente sobre los ojos
+            let eyewearMarkup = '';
+            if (look.acc.eyewear === 'visor') {
+                eyewearMarkup = `
+                    <path d="M ${cx - 19},65 L ${cx + 19},65 L ${cx + 17},75 L ${cx + 2},75 L ${cx},72 L ${cx - 2},75 L ${cx - 17},75 Z"
+                          fill="${accCol}" fill-opacity="0.65" stroke="#ffffff" stroke-width="1.5"/>
+                `;
+            } else if (look.acc.eyewear === 'heart') {
+                eyewearMarkup = `
+                    <path d="M ${leftEyeX},75 C ${leftEyeX - 8},70 ${leftEyeX - 6},63 ${leftEyeX},67 C ${leftEyeX + 6},63 ${leftEyeX + 8},70 ${leftEyeX},75 Z"
+                          fill="${accCol}" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.3"/>
+                    <path d="M ${rightEyeX},75 C ${rightEyeX - 8},70 ${rightEyeX - 6},63 ${rightEyeX},67 C ${rightEyeX + 6},63 ${rightEyeX + 8},70 ${rightEyeX},75 Z"
+                          fill="${accCol}" fill-opacity="0.78" stroke="#ffffff" stroke-width="1.3"/>
+                    <line x1="${leftEyeX + 6}" y1="69" x2="${rightEyeX - 6}" y2="69" stroke="#ffffff" stroke-width="1.6"/>
+                `;
+            }
+
+            return `
+                <svg viewBox="0 0 255 ${Math.max(390,footBotY+12)}" width="100%" height="100%">
+                    <defs>
+                        ${buildTextureDef(topTexId, look.topFabric, look.topColor)}
+                        ${buildTextureDef(botTexId, look.bottomFabric, look.bottomColor)}
+                        <radialGradient id="${ns}_face" cx="43%" cy="36%" r="72%"><stop offset="0" stop-color="${skinLight}"/><stop offset=".65" stop-color="${m.skinColor}"/><stop offset="1" stop-color="${skinDark}"/></radialGradient>
+                        <radialGradient id="${ns}_blush"><stop offset="0" stop-color="#e85588" stop-opacity=".40"/><stop offset="1" stop-color="#e85588" stop-opacity="0"/></radialGradient>
+                        <radialGradient id="${ns}_iris"><stop offset="0" stop-color="#5e315f"/><stop offset=".65" stop-color="#a56b8e"/><stop offset="1" stop-color="#492443"/></radialGradient>
+                        <linearGradient id="${ns}_skin" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="${skinDark}"/>
+                            <stop offset="36%" stop-color="${skinLight}"/><stop offset="65%" stop-color="${m.skinColor}"/>
+                            <stop offset="100%" stop-color="${skinDark}"/>
+                        </linearGradient>
+                        <linearGradient id="${ns}_hair" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="${hairLight}"/>
+                            <stop offset="55%" stop-color="${m.hairColor}"/>
+                            <stop offset="100%" stop-color="${hairDark}"/>
+                        </linearGradient>
+                    </defs>
+
+                    <!-- 1. Cabello posterior y nuca -->
+                    ${backHairMarkup}
+                    ${rearStrands}
+
+                    <!-- 2. Cuello estilizado -->
+                    <path d="M ${cx - neckHalfW},${neckTopY} L ${cx + neckHalfW},${neckTopY} L ${cx + neckHalfW + 1},${neckBotY} L ${cx - neckHalfW - 1},${neckBotY} Z"
+                          fill="url(#${ns}_skin)" stroke="#22063d" stroke-width="1.8"/>
+
+                    <!-- 3. Brazos estilizados -->
+                    <path d="${armsPath}" fill="url(#${ns}_skin)" stroke="#22063d" stroke-width="1.8" stroke-linejoin="round"/>
+
+                    <g stroke="${skinDark}" stroke-width=".65" fill="none" stroke-linecap="round" opacity=".85">
+                    ${[leftHandX,rightHandX].map((x,i)=>`<path d="M ${x},${handY+2} l ${i?1:-1},5 M ${x+(i?-2:2)},${handY+2} l 0,5"/>`).join('')}
+                    </g>
+                    <!-- 4. Torso anatómico curvo -->
+                    <path d="${bodyTorsoPath}" fill="url(#${ns}_skin)" stroke="#22063d" stroke-width="1.8" stroke-linejoin="round"/>
+
+                    <path d="M ${cx-5},${neckBotY+5} Q ${cx-13},${shY-3} ${leftShX+5},${shY+3} M ${cx+5},${neckBotY+5} Q ${cx+13},${shY-3} ${rightShX-5},${shY+3}" stroke="${skinDark}" stroke-width=".8" opacity=".7" fill="none"/>
+                    <!-- 5. Piernas estilizadas -->
+                    <path d="${legsPath}" fill="url(#${ns}_skin)" stroke="#22063d" stroke-width="1.8" stroke-linejoin="round"/>
+
+                    <!-- 6. Calzado ajustado -->
+                    ${shoesMarkup}
+
+                    <!-- 7. Prendas confeccionadas paramétricas (envuelven todo el cuerpo sin que sobresalga piel) -->
+                    ${garmentsMarkup}
+
+                    <!-- 8. Cinturón ajustado a la cintura -->
+                    ${beltMarkup}
+
+                    <!-- 9. Bolso protagonista XL -->
+                    ${bagMarkup}
+
+                    <!-- 10. Cabeza estilizada -->
+                    <ellipse cx="${cx-headRx+1}" cy="75" rx="4" ry="6" fill="${m.skinColor}" stroke="${skinDark}" stroke-width="1"/><ellipse cx="${cx+headRx-1}" cy="75" rx="4" ry="6" fill="${m.skinColor}" stroke="${skinDark}" stroke-width="1"/>
+                    <path d="${facePath}" fill="url(#${ns}_face)" stroke="#49243e" stroke-width="1.35"/>
+                    <ellipse cx="${cx-13}" cy="78" rx="7" ry="4.6" fill="url(#${ns}_blush)"/><ellipse cx="${cx+13}" cy="78" rx="7" ry="4.6" fill="url(#${ns}_blush)"/>
+
+                    <!-- 11. Facciones del rostro -->
+                    ${browMarkup}
+                    ${eyesMarkup}
+                    ${noseMarkup}
+                    ${mouthMarkup}
+
+                    <!-- 12. Casco craneal de cabello superior, gargantilla/visera y gafas -->
+                    ${frontHairMarkup}
+                    ${hairLines}
+                    ${headNeckAccMarkup}
+                    ${eyewearMarkup}
+                </svg>
+            `;
+        }
+
+        /* ====================================================================
+           5. PUNTUACIÓN GLAMOUR
+           ==================================================================== */
+        function computeScore(look) {
+            const topObj = PATTERNS.tops.find(t => t.id === look.topId) || PATTERNS.tops[0];
+            const botObj = PATTERNS.bottoms.find(b => b.id === look.bottomId) || PATTERNS.bottoms[0];
+            let total = isFullDressLook(look) ? (botObj.glam + 24) : (topObj.glam + botObj.glam);
+
+            const f1 = FABRICS.find(f => f.id === look.topFabric);
+            const f2 = FABRICS.find(f => f.id === look.bottomFabric);
+            total += (f1 ? f1.bonus : 10) + (isFullDressLook(look) ? 10 : (f2 ? f2.bonus : 10));
+
+            total += look.cutNodes.filter(Boolean).length * 3;
+            if (look.topTrim !== 'normal') total += 4;
+            if (look.bottomTrim !== 'normal') total += 4;
+
+            Object.keys(ACCESSORIES).forEach(cat => {
+                const found = ACCESSORIES[cat].find(a => a.id === look.acc[cat]);
+                if (found) total += found.bonus;
+            });
+
+            return Math.min(100, Math.max(70, Math.round(total * 0.68)));
+        }
+
+        /* ====================================================================
+           6. RENDERIZADO GENERAL DE LA INTERFAZ
+           ==================================================================== */
+        function renderAll() {
+            renderSlots();
+            renderStageHeader();
+            renderLeftWindow();
+            renderMannequinWindow();
+            renderDraftingWindow();
+            updateRunwayButton();
+        }
+
+        function renderSlots() {
+            const row = document.getElementById('looksSlotsRow');
+            row.innerHTML = '';
+            let ready = 0;
+
+            state.looks.forEach((lk, idx) => {
+                if (lk.saved) ready++;
+                const topObj = PATTERNS.tops.find(t => t.id === lk.topId);
+                const botObj = PATTERNS.bottoms.find(b => b.id === lk.bottomId);
+                const summary = isFullDressLook(lk) ? botObj.name : `${topObj.name.split(' ')[0]} + ${botObj.name.split(' ')[0]}`;
+
+                const div = document.createElement('div');
+                div.className = `look-slot ${idx === state.activeLook ? 'active' : ''} ${lk.saved ? 'saved' : ''}`;
+                div.onclick = () => selectLookSlot(idx);
+                div.innerHTML = `
+                    <span class="look-slot-num retro-font">LOOK #${idx + 1}</span>
+                    <span class="look-slot-tag">${lk.saved ? '✅ LISTO' : '✏️ EDITAR'}</span>
+                    <span class="look-slot-mini">${summary}</span>
+                `;
+                row.appendChild(div);
+            });
+
+            document.getElementById('looksReadyBadge').textContent = `${ready} / ${Math.max(3, state.looks.length)} LISTOS`;
+        }
+
+        function renderStageHeader() {
+            document.getElementById('stageCounterText').textContent = `ETAPA ${state.stage} DE 4`;
+            for (let s = 1; s <= 4; s++) {
+                const el = document.getElementById(`pillStage${s}`);
+                el.classList.remove('active', 'done');
+                if (s === state.stage) el.classList.add('active');
+                else if (s < state.stage) el.classList.add('done');
+            }
+            document.getElementById('btnPrevStep').disabled = state.stage === 1;
+            const nextBtn = document.getElementById('btnNextStep');
+            if (state.stage < 4) {
+                nextBtn.textContent = 'Siguiente Etapa ➡️';
+                nextBtn.className = 'y2k-btn btn-pink';
+            } else {
+                nextBtn.textContent = '💾 Guardar Conjunto';
+                nextBtn.className = 'y2k-btn btn-lime';
+            }
+        }
+
+        function renderLeftWindow() {
+            const titleEl = document.getElementById('leftWinTitle');
+            const bodyEl = document.getElementById('leftWinBody');
+            const look = currentLook();
+            const m = look.model;
+
+            if (state.stage === 1) {
+                titleEl.textContent = '🧬 ETAPA 1: ASPECTO Y MANIQUÍ';
+
+                const skinSwatches = SKIN_SWATCHES.map(hex => `
+                    <div class="swatch-circle" style="background:${hex};" onclick="updateModelProp('skinColor', '${hex}')"></div>
+                `).join('');
+
+                const hairSwatches = HAIR_SWATCHES.map(hex => `
+                    <div class="swatch-circle" style="background:${hex};" onclick="updateModelProp('hairColor', '${hex}')"></div>
+                `).join('');
+
+                let tabContent = '';
+                if (state.appearanceTab === 'base') {
+                    const hairCards = HAIRSTYLES.map(h => `
+                        <div class="hair-card ${m.hairstyle === h.id ? 'selected' : ''}" onclick="updateModelProp('hairstyle', '${h.id}')">
+                            ${h.name}
+                        </div>
+                    `).join('');
+
+                    tabContent = `
+                        <div class="box-section">
+                            <div class="section-label retro-font"><span>👤 ESTILO / GÉNERO DEL MODELO</span></div>
+                            <div class="gender-grid">
+                                <div class="gender-card ${m.gender === 'female' ? 'selected' : ''}" onclick="updateModelProp('gender', 'female')">
+                                    ♀️ Femenino Y2K
+                                </div>
+                                <div class="gender-card ${m.gender === 'male' ? 'selected' : ''}" onclick="updateModelProp('gender', 'male')">
+                                    ♂️ Masculino Y2K
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="box-section">
+                            <div class="section-label retro-font"><span>💇 PEINADO COMPLETO 2000</span></div>
+                            <div class="hair-grid">${hairCards}</div>
+                        </div>
+
+                        <div class="box-section">
+                            <div class="section-label retro-font">
+                                <span>🎨 COLOR DEL CABELLO</span>
+                                <input type="color" value="${m.hairColor}" oninput="updateModelProp('hairColor', this.value)" style="width:32px; height:22px; border:1.5px solid #22063d; border-radius:5px; padding:0; cursor:pointer;">
+                            </div>
+                            <div class="quick-swatches">${hairSwatches}</div>
+                        </div>
+
+                        <div class="box-section">
+                            <div class="section-label retro-font">
+                                <span>✨ TONO DE PIEL</span>
+                                <input type="color" value="${m.skinColor}" oninput="updateModelProp('skinColor', this.value)" style="width:32px; height:22px; border:1.5px solid #22063d; border-radius:5px; padding:0; cursor:pointer;">
+                            </div>
+                            <div class="quick-swatches">${skinSwatches}</div>
+                        </div>
+                    `;
+                } else if (state.appearanceTab === 'face') {
+                    tabContent = `
+                        <div class="box-section">
+                            <div class="section-label retro-font"><span>👀 FORMA Y TAMAÑO DE OJOS</span></div>
+                            <div class="mini-select-row">
+                                <div class="mini-chip ${m.eyeStyle === 'almond' ? 'active' : ''}" onclick="updateModelProp('eyeStyle', 'almond')">Almendra</div>
+                                <div class="mini-chip ${m.eyeStyle === 'round' ? 'active' : ''}" onclick="updateModelProp('eyeStyle', 'round')">Grandes</div>
+                                <div class="mini-chip ${m.eyeStyle === 'sharp' ? 'active' : ''}" onclick="updateModelProp('eyeStyle', 'sharp')">Rasgados</div>
+                            </div>
+                            <div class="slider-row">
+                                <div class="slider-top"><span>Tamaño ojos</span><span>${Math.round(m.eyeSize * 100)}%</span></div>
+                                <input type="range" min="0.75" max="1.35" step="0.05" value="${m.eyeSize}" oninput="updateModelProp('eyeSize', parseFloat(this.value))">
+                            </div>
+                        </div>
+
+                        <div class="box-section">
+                            <div class="section-label retro-font"><span>🤨 CEJAS Y NARIZ</span></div>
+                            <div class="mini-select-row">
+                                <div class="mini-chip ${m.browStyle === 'arched' ? 'active' : ''}" onclick="updateModelProp('browStyle', 'arched')">Arqueadas</div>
+                                <div class="mini-chip ${m.browStyle === 'straight' ? 'active' : ''}" onclick="updateModelProp('browStyle', 'straight')">Rectas</div>
+                                <div class="mini-chip ${m.browStyle === 'bold' ? 'active' : ''}" onclick="updateModelProp('browStyle', 'bold')">Marcadas</div>
+                            </div>
+                            <div class="slider-row">
+                                <div class="slider-top"><span>Proporción nariz</span><span>${Math.round(m.noseSize * 100)}%</span></div>
+                                <input type="range" min="0.75" max="1.30" step="0.05" value="${m.noseSize}" oninput="updateModelProp('noseSize', parseFloat(this.value))">
+                            </div>
+                        </div>
+
+                        <div class="box-section">
+                            <div class="section-label retro-font"><span>💋 LABIOS / BOCA</span></div>
+                            <div class="mini-select-row">
+                                <div class="mini-chip ${m.lipStyle === 'gloss' ? 'active' : ''}" onclick="updateModelProp('lipStyle', 'gloss')">Glossy</div>
+                                <div class="mini-chip ${m.lipStyle === 'smile' ? 'active' : ''}" onclick="updateModelProp('lipStyle', 'smile')">Sonrisa</div>
+                                <div class="mini-chip ${m.lipStyle === 'neutral' ? 'active' : ''}" onclick="updateModelProp('lipStyle', 'neutral')">Neutro</div>
+                            </div>
+                            <div class="slider-row">
+                                <div class="slider-top"><span>Volumen labios</span><span>${Math.round(m.lipSize * 100)}%</span></div>
+                                <input type="range" min="0.75" max="1.35" step="0.05" value="${m.lipSize}" oninput="updateModelProp('lipSize', parseFloat(this.value))">
+                            </div>
+                        </div>
+                    `;
+                } else {
+                    tabContent = `
+                        <div class="box-section">
+                            <div class="section-label retro-font">
+                                <span>📏 PROPORCIONES DEL FIGURÍN</span>
+                                <button class="trim-btn" onclick="resetProportions()" style="padding:3px 8px; font-size:0.68rem;">Reset</button>
+                            </div>
+
+                            <div class="slider-row">
+                                <div class="slider-top"><span>Ancho de hombros</span><span>${Math.round(m.shoulderWidth * 100)}%</span></div>
+                                <input type="range" min="0.84" max="1.22" step="0.02" value="${m.shoulderWidth}" oninput="updateModelProp('shoulderWidth', parseFloat(this.value))">
+                            </div>
+
+                            <div class="slider-row">
+                                <div class="slider-top"><span>Ancho de cintura</span><span>${Math.round(m.waistWidth * 100)}%</span></div>
+                                <input type="range" min="0.82" max="1.20" step="0.02" value="${m.waistWidth}" oninput="updateModelProp('waistWidth', parseFloat(this.value))">
+                            </div>
+
+                            <div class="slider-row">
+                                <div class="slider-top"><span>Ancho de caderas</span><span>${Math.round(m.hipWidth * 100)}%</span></div>
+                                <input type="range" min="0.82" max="1.22" step="0.02" value="${m.hipWidth}" oninput="updateModelProp('hipWidth', parseFloat(this.value))">
+                            </div>
+
+                            <div class="slider-row">
+                                <div class="slider-top"><span>Longitud de torso</span><span>${Math.round(m.torsoLength * 100)}%</span></div>
+                                <input type="range" min="0.88" max="1.14" step="0.02" value="${m.torsoLength}" oninput="updateModelProp('torsoLength', parseFloat(this.value))">
+                            </div>
+
+                            <div class="slider-row">
+                                <div class="slider-top"><span>Longitud de piernas</span><span>${Math.round(m.legLength * 100)}%</span></div>
+                                <input type="range" min="0.88" max="1.14" step="0.02" value="${m.legLength}" oninput="updateModelProp('legLength', parseFloat(this.value))">
+                            </div>
+                        </div>
+                    `;
+                }
+
+                bodyEl.innerHTML = `
+                    <div class="tabs-row">
+                        <button class="sub-tab ${state.appearanceTab === 'base' ? 'active' : ''}" onclick="switchAppearanceTab('base')">♀️♂️ Pelo/Base</button>
+                        <button class="sub-tab ${state.appearanceTab === 'face' ? 'active' : ''}" onclick="switchAppearanceTab('face')">😊 Facciones</button>
+                        <button class="sub-tab ${state.appearanceTab === 'body' ? 'active' : ''}" onclick="switchAppearanceTab('body')">📐 Maniquí</button>
+                    </div>
+                    <div class="scroll-panel">${tabContent}</div>
+                `;
+            } else if (state.stage === 2) {
+                titleEl.textContent = '✂️ ETAPA 2: CATÁLOGO DE PATRONES';
+                const items = PATTERNS[state.patternTab];
+
+                const cards = items.map(item => {
+                    const selected = (state.patternTab === 'tops' && look.topId === item.id && !isFullDressLook(look)) ||
+                                     (state.patternTab === 'bottoms' && look.bottomId === item.id);
+                    return `
+                        <div class="card-option ${selected ? 'selected' : ''}" onclick="choosePattern('${state.patternTab}', '${item.id}')">
+                            <span class="card-code retro-font">${item.code}</span>
+                            <div class="card-thumb">
+                                <svg viewBox="45 25 170 160" width="50" height="50">
+                                    <path d="${item.trims.normal.pattern}" fill="#ff99cc" stroke="#3a7afe" stroke-width="5" stroke-dasharray="6 4"/>
+                                </svg>
+                            </div>
+                            <div class="card-title">${item.name}</div>
+                            <div class="card-pts">+${item.glam} Glam</div>
+                        </div>
+                    `;
+                }).join('');
+
+                bodyEl.innerHTML = `
+                    <div class="tabs-row">
+                        <button class="sub-tab ${state.patternTab === 'tops' ? 'active' : ''}" onclick="switchPatternTab('tops')">👚 Parte Superior</button>
+                        <button class="sub-tab ${state.patternTab === 'bottoms' ? 'active' : ''}" onclick="switchPatternTab('bottoms')">👖 Inferior / Vestido</button>
+                    </div>
+                    <div style="font-size:0.78rem; font-weight:700; color:#5a189a;">
+                        Elige el molde y recórtalo con la ✂️ Tijera en la mesa derecha.
+                    </div>
+                    <div class="scroll-panel">
+                        <div class="catalog-grid">${cards}</div>
+                    </div>
+                `;
+            } else if (state.stage === 3) {
+                titleEl.textContent = '🎨 ETAPA 3: MATERIALES Y ESPECTRO';
+                const fullDress = isFullDressLook(look);
+                const target = fullDress ? 'top' : state.colorTarget;
+                const activeFabric = target === 'top' ? look.topFabric : look.bottomFabric;
+                const activeColor = target === 'top' ? look.topColor : look.bottomColor;
+                const mixA = target === 'top' ? look.topMixA : look.bottomMixA;
+                const mixB = target === 'top' ? look.topMixB : look.bottomMixB;
+                const mixRatio = target === 'top' ? look.topMixRatio : look.bottomMixRatio;
+
+                const targetTabs = fullDress
+                    ? `<div style="background:#ffe3f1; padding:7px; border-radius:10px; text-align:center; font-weight:700; color:#ff4fa3; font-size:0.82rem;">👗 Editando Vestido Completo</div>`
+                    : `
+                        <div class="tabs-row">
+                            <button class="sub-tab ${state.colorTarget === 'top' ? 'active' : ''}" onclick="switchColorTarget('top')">👚 Prenda Superior</button>
+                            <button class="sub-tab ${state.colorTarget === 'bottom' ? 'active' : ''}" onclick="switchColorTarget('bottom')">👖 Prenda Inferior</button>
+                        </div>
+                    `;
+
+                const fabricCards = FABRICS.map(f => {
+                    const lCol = shiftHex(activeColor, 60);
+                    const dCol = shiftHex(activeColor, -60);
+                    let bg = activeColor;
+                    if (f.id === 'satin') bg = `linear-gradient(135deg, ${dCol}, ${lCol}, ${activeColor})`;
+                    if (f.id === 'vinyl') bg = `linear-gradient(90deg, ${dCol}, #fff 36%, ${activeColor})`;
+                    if (f.id === 'denim') bg = `repeating-linear-gradient(45deg, ${activeColor} 0 4px, ${lCol} 4px 6px)`;
+                    if (f.id === 'plaid') bg = `repeating-linear-gradient(0deg, ${activeColor} 0 6px, ${lCol} 6px 10px)`;
+                    if (f.id === 'leopard') bg = `radial-gradient(circle, ${dCol} 25%, ${activeColor} 30%)`;
+
+                    return `
+                        <div class="fabric-card ${activeFabric === f.id ? 'selected' : ''}" onclick="chooseFabric('${f.id}')">
+                            <div class="fabric-dot" style="background:${bg};"></div>
+                            <div style="font-weight:700; font-size:0.75rem;">${f.name}</div>
+                        </div>
+                    `;
+                }).join('');
+
+                const quickBtns = QUICK_COLORS.map(hex => `
+                    <div class="swatch-circle" style="background:${hex};" onclick="applySolidColor('${hex}')" title="${hex}"></div>
+                `).join('');
+
+                bodyEl.innerHTML = `
+                    ${targetTabs}
+                    <div class="scroll-panel">
+                        <div class="box-section">
+                            <div class="section-label retro-font"><span>1. TEXTURA DE MATERIAL</span></div>
+                            <div class="fabrics-grid">${fabricCards}</div>
+                        </div>
+
+                        <div class="box-section">
+                            <div class="section-label retro-font"><span>2. ESPECTRO Y MEZCLADOR</span></div>
+                            <div class="spectrum-canvas-wrap" id="spectrumWrap">
+                                <canvas id="hslSpectrumCanvas" width="320" height="78"></canvas>
+                                <div class="spectrum-cursor" id="spectrumCursor"></div>
+                            </div>
+
+                            <div class="quick-swatches">${quickBtns}</div>
+
+                            <div class="mixer-panel">
+                                <div class="mixer-row">
+                                    <span>🧪 MEZCLAR 2 TONOS:</span>
+                                    <span style="display:inline-flex; align-items:center; gap:5px;">
+                                        Color:
+                                        <span style="display:inline-block; width:22px; height:16px; border-radius:4px; border:1.5px solid #22063d; background:${activeColor};"></span>
+                                    </span>
+                                </div>
+                                <div class="mixer-row">
+                                    <input type="color" value="${mixA}" onchange="updateMixer('A', this.value)" title="Color Base A">
+                                    <input type="range" min="0" max="100" value="${mixRatio}" oninput="updateMixer('ratio', this.value)">
+                                    <input type="color" value="${mixB}" onchange="updateMixer('B', this.value)" title="Color Mezcla B">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+
+                initSpectrumCanvas();
+            } else {
+                titleEl.textContent = '👜 ETAPA 4: COMPLEMENTOS TEÑIBLES';
+                const accQuick = QUICK_COLORS.map(hex => `
+                    <div class="swatch-circle" style="background:${hex};" onclick="setAccColor('${hex}')"></div>
+                `).join('');
+
+                const groups = [
+                    { key: 'bags', label: '👜 Bolsos Protagonistas XL' },
+                    { key: 'eyewear', label: '🕶️ Gafas Y2K' },
+                    { key: 'belts', label: '🦋 Cinturones' },
+                    { key: 'headneck', label: '💎 Gargantillas / Visera' },
+                    { key: 'shoes', label: '👢 Calzado Plataforma / Chunky' }
+                ];
+
+                const groupsHtml = groups.map(g => {
+                    const opts = ACCESSORIES[g.key].map(opt => {
+                        const sel = look.acc[g.key] === opt.id;
+                        return `
+                            <div class="card-option ${sel ? 'selected' : ''}" style="padding:6px;" onclick="chooseAccessory('${g.key}', '${opt.id}')">
+                                <div style="font-size:1.3rem;">${opt.icon}</div>
+                                <div class="card-title" style="font-size:0.74rem;">${opt.name}</div>
+                                <div class="card-pts">+${opt.bonus} pts</div>
+                            </div>
+                        `;
+                    }).join('');
+
+                    return `
+                        <div style="margin-bottom:8px;">
+                            <div class="section-label retro-font" style="margin-bottom:4px;"><span>${g.label}</span></div>
+                            <div style="display:grid; grid-template-columns:repeat(2,1fr); gap:6px;">${opts}</div>
+                        </div>
+                    `;
+                }).join('');
+
+                bodyEl.innerHTML = `
+                    <div class="mixer-panel" style="background:#ffffff;">
+                        <div class="mixer-row">
+                            <span>🎨 TEÑIR COMPLEMENTOS:</span>
+                            <input type="color" value="${look.accColor}" oninput="setAccColor(this.value)">
+                        </div>
+                        <div class="quick-swatches">${accQuick}</div>
+                    </div>
+                    <div class="scroll-panel">${groupsHtml}</div>
+                `;
+            }
+        }
+
+        function renderMannequinWindow() {
+            const look = currentLook();
+            document.getElementById('lookTitleInput').value = look.name;
+            document.getElementById('mannequinSvgContainer').innerHTML = renderModelSVG(look, 'main_m');
+
+            const pts = computeScore(look);
+            const stars = pts >= 92 ? '★★★★★' : pts >= 82 ? '★★★★☆' : '★★★☆☆';
+            document.getElementById('glamScoreLabel').textContent = `${stars} (${pts} pts)`;
+        }
+
+        function renderDraftingWindow() {
+            const look = currentLook();
+            const fullDress = isFullDressLook(look);
+            const activeTarget = fullDress ? 'bottom' : state.scissorTarget;
+
+            const patObj = (activeTarget === 'bottom')
+                ? PATTERNS.bottoms.find(b => b.id === look.bottomId)
+                : PATTERNS.tops.find(t => t.id === look.topId);
+
+            const currentTrimKey = (activeTarget === 'bottom') ? look.bottomTrim : look.topTrim;
+            const currentTrim = patObj.trims[currentTrimKey] || patObj.trims.normal;
+
+            document.getElementById('patternCodeTag').textContent = `MOLDE: ${patObj.code} // ${currentTrim.label.toUpperCase()}`;
+            document.getElementById('scissorTargetLabel').textContent = fullDress ? 'VESTIDO' : (activeTarget === 'top' ? 'SUPERIOR' : 'INFERIOR');
+
+            const trimKeys = ['normal', 'crop', 'cutout', 'diag'];
+            document.getElementById('scissorButtonsGrid').innerHTML = trimKeys.map(k => `
+                <button class="trim-btn ${currentTrimKey === k ? 'active' : ''}" onclick="applyGarmentTrim('${k}')">
+                    ✂️ ${patObj.trims[k].label}
+                </button>
+            `).join('');
+
+            const allCut = look.cutNodes.every(Boolean);
+            const banner = document.getElementById('cutStatusBanner');
+            if (allCut) {
+                banner.innerHTML = '✨ ¡MOLDE CORTADO E HILVANADO! Puedes recortarlo con la tijera.';
+                banner.style.background = 'linear-gradient(90deg, #3a7afe, #a56eff)';
+            } else {
+                const left = 4 - look.cutNodes.filter(Boolean).length;
+                banner.innerHTML = `✂️ Haz clic en los ${left} nodos lima del patrón para recortar la tela`;
+                banner.style.background = 'linear-gradient(90deg, #ff4fa3, #a56eff)';
+            }
+
+            const nodesSvg = patObj.nodes.map((pt, idx) => {
+                const done = look.cutNodes[idx];
+                return `
+                    <g class="cut-node" onclick="clickCutNode(${idx})">
+                        <circle cx="${pt[0]}" cy="${pt[1]}" r="${done ? 8 : 11}"
+                                fill="${done ? '#3a7afe' : '#b8ff3b'}" stroke="#22063d" stroke-width="2"/>
+                        <text x="${pt[0]}" y="${pt[1] + 4}" text-anchor="middle" font-size="11" font-weight="bold" fill="#22063d">
+                            ${done ? '✓' : '✂'}
+                        </text>
+                    </g>
+                `;
+            }).join('');
+
+            document.getElementById('draftingSvg').innerHTML = `
+                <line x1="130" y1="12" x2="130" y2="202" stroke="#3a7afe" stroke-width="1" stroke-dasharray="4 4"/>
+                <text x="135" y="22" fill="#c2dbff" font-family="monospace" font-size="9">HILO CENTRAL ↑↓</text>
+                <path d="${currentTrim.pattern}" class="pattern-outline ${allCut ? 'stitched' : ''}"/>
+                ${nodesSvg}
+            `;
+
+            const topObj = PATTERNS.tops.find(t => t.id === look.topId);
+            const botObj = PATTERNS.bottoms.find(b => b.id === look.bottomId);
+            const genderLabel = look.model.gender === 'male' ? '♂️ Masculino' : '♀️ Femenino';
+
+            document.getElementById('techCardInfo').innerHTML = `
+                <div><strong>👤 Modelo:</strong> ${genderLabel} (${HAIRSTYLES.find(h => h.id === look.model.hairstyle).name})</div>
+                <div><strong>📋 Patrón:</strong> ${patObj.name} (${currentTrim.label})</div>
+                <div><strong>🪡 Costura:</strong> ${patObj.darts}</div>
+                <div><strong>👗 Look:</strong> ${fullDress ? botObj.name : `${topObj.name} + ${botObj.name}`}</div>
+            `;
+        }
+
+        function updateRunwayButton() {
+            const savedCount = state.looks.filter(l => l.saved).length;
+            const btn = document.getElementById('btnStartRunway');
+            btn.textContent = `👠 ¡PASARELA FINAL! (${savedCount}/3)`;
+            btn.disabled = savedCount < 3;
+        }
+
+        /* ====================================================================
+           7. ESPECTRO CONTINUO EN CANVAS (HSL)
+           ==================================================================== */
+        function initSpectrumCanvas() {
+            const canvas = document.getElementById('hslSpectrumCanvas');
+            const wrap = document.getElementById('spectrumWrap');
+            if (!canvas || !wrap) return;
+
+            const ctx = canvas.getContext('2d');
+            const w = canvas.width;
+            const h = canvas.height;
+
+            const hueGrad = ctx.createLinearGradient(0, 0, w, 0);
+            hueGrad.addColorStop(0.00, '#ff0000');
+            hueGrad.addColorStop(0.17, '#ffff00');
+            hueGrad.addColorStop(0.33, '#00ff00');
+            hueGrad.addColorStop(0.50, '#00ffff');
+            hueGrad.addColorStop(0.67, '#0000ff');
+            hueGrad.addColorStop(0.83, '#ff00ff');
+            hueGrad.addColorStop(1.00, '#ff0000');
+            ctx.fillStyle = hueGrad;
+            ctx.fillRect(0, 0, w, h);
+
+            const lightGrad = ctx.createLinearGradient(0, 0, 0, h);
+            lightGrad.addColorStop(0, 'rgba(255,255,255,0.85)');
+            lightGrad.addColorStop(0.5, 'rgba(255,255,255,0)');
+            lightGrad.addColorStop(1, 'rgba(0,0,0,0.75)');
+            ctx.fillStyle = lightGrad;
+            ctx.fillRect(0, 0, w, h);
+
+            let dragging = false;
+            const pickAt = (clientX, clientY) => {
+                const rect = canvas.getBoundingClientRect();
+                const x = Math.max(0, Math.min(rect.width - 1, clientX - rect.left));
+                const y = Math.max(0, Math.min(rect.height - 1, clientY - rect.top));
+
+                const cursor = document.getElementById('spectrumCursor');
+                if (cursor) {
+                    cursor.style.left = `${(x / rect.width) * 100}%`;
+                    cursor.style.top = `${(y / rect.height) * 100}%`;
+                }
+
+                const cx = Math.floor((x / rect.width) * w);
+                const cy = Math.floor((y / rect.height) * h);
+                const pixel = ctx.getImageData(cx, cy, 1, 1).data;
+                const hex = rgbToHex(pixel[0], pixel[1], pixel[2]);
+                applySolidColor(hex, false);
+            };
+
+            wrap.onmousedown = (e) => { dragging = true; pickAt(e.clientX, e.clientY); };
+            window.addEventListener('mousemove', (e) => { if (dragging) pickAt(e.clientX, e.clientY); });
+            window.addEventListener('mouseup', () => { dragging = false; });
+
+            wrap.ontouchstart = (e) => { dragging = true; pickAt(e.touches[0].clientX, e.touches[0].clientY); };
+            wrap.ontouchmove = (e) => { if (dragging) { e.preventDefault(); pickAt(e.touches[0].clientX, e.touches[0].clientY); } };
+            wrap.ontouchend = () => { dragging = false; };
+        }
+
+        /* ====================================================================
+           8. EVENTOS Y ACCIONES DEL JUEGO
+           ==================================================================== */
+        function setStage(s) {
+            state.stage = s;
+            beep(660, 'sine', 0.09);
+            renderAll();
+        }
+
+        function nextStage() {
+            if (state.stage < 4) {
+                state.stage++;
+                beep(760, 'triangle', 0.11);
+                renderAll();
+            } else {
+                saveCurrentLook();
+            }
+        }
+
+        function prevStage() {
+            if (state.stage > 1) {
+                state.stage--;
+                beep(520, 'triangle', 0.11);
+                renderAll();
+            }
+        }
+
+        function switchAppearanceTab(tab) {
+            state.appearanceTab = tab;
+            beep(620, 'sine', 0.08);
+            renderLeftWindow();
+        }
+
+        function updateModelProp(prop, value) {
+            const look = currentLook();
+            look.model[prop] = value;
+
+            if (prop === 'gender') {
+                if (value === 'male') {
+                    look.model.shoulderWidth = 1.08;
+                    look.model.waistWidth = 1.06;
+                    look.model.hipWidth = 0.94;
+                    look.model.browStyle = 'bold';
+                    look.model.lipStyle = 'neutral';
+                    if (look.model.hairstyle === 'high_ponytail' || look.model.hairstyle === 'space_buns') {
+                        look.model.hairstyle = 'spiky_gel';
+                    }
+                    if (isFullDressLook(look)) {
+                        look.bottomId = 'cargo_parachute';
+                    }
+                } else {
+                    look.model.shoulderWidth = 1.0;
+                    look.model.waistWidth = 1.0;
+                    look.model.hipWidth = 1.0;
+                    look.model.browStyle = 'arched';
+                    look.model.lipStyle = 'gloss';
+                    if (look.model.hairstyle === 'spiky_gel') {
+                        look.model.hairstyle = 'high_ponytail';
+                    }
+                }
+            }
+
+            look.saved = false;
+            beep(700, 'sine', 0.06, 0.07);
+            renderMannequinWindow();
+            renderDraftingWindow();
+            if (prop === 'gender' || prop === 'hairstyle' || prop === 'eyeStyle' || prop === 'browStyle' || prop === 'lipStyle') {
+                renderLeftWindow();
+            }
+        }
+
+        function resetProportions() {
+            const m = currentLook().model;
+            m.shoulderWidth = 1.0;
+            m.waistWidth = 1.0;
+            m.hipWidth = 1.0;
+            m.torsoLength = 1.0;
+            m.legLength = 1.0;
+            beep(780, 'triangle', 0.1);
+            renderLeftWindow();
+            renderMannequinWindow();
+        }
+
+        function switchPatternTab(tab) {
+            state.patternTab = tab;
+            state.scissorTarget = (tab === 'bottoms') ? 'bottom' : 'top';
+            beep(600, 'sine', 0.08);
+            renderLeftWindow();
+            renderDraftingWindow();
+        }
+
+        function choosePattern(tab, id) {
+            const look = currentLook();
+            if (tab === 'tops') {
+                look.topId = id;
+                if (isFullDressLook(look)) look.bottomId = 'pleated_skirt';
+                state.scissorTarget = 'top';
+            } else {
+                look.bottomId = id;
+                state.scissorTarget = 'bottom';
+            }
+            look.cutNodes = [false, false, false, false];
+            look.saved = false;
+            beep(720, 'triangle', 0.11);
+            renderAll();
+        }
+
+        function applyGarmentTrim(trimKey) {
+            const look = currentLook();
+            if (isFullDressLook(look) || state.scissorTarget === 'bottom') {
+                look.bottomTrim = trimKey;
+            } else {
+                look.topTrim = trimKey;
+            }
+            look.saved = false;
+            soundSnip();
+            renderMannequinWindow();
+            renderDraftingWindow();
+            showToast('✂️ ¡Corte modificado en el molde y ajustado al maniquí!');
+        }
+
+        function clickCutNode(idx) {
+            const look = currentLook();
+            if (!look.cutNodes[idx]) {
+                look.cutNodes[idx] = true;
+                soundSnip();
+                if (look.cutNodes.every(Boolean)) {
+                    soundChord();
+                    showToast('✨ ¡Patrón recortado e hilvanado!');
+                }
+                renderDraftingWindow();
+                renderMannequinWindow();
+            }
+        }
+
+        function switchColorTarget(target) {
+            state.colorTarget = target;
+            state.scissorTarget = target;
+            beep(620, 'sine', 0.08);
+            renderLeftWindow();
+            renderDraftingWindow();
+        }
+
+        function chooseFabric(fabId) {
+            const look = currentLook();
+            const target = isFullDressLook(look) ? 'top' : state.colorTarget;
+            if (target === 'top') look.topFabric = fabId;
+            else look.bottomFabric = fabId;
+            look.saved = false;
+            beep(780, 'sine', 0.09);
+            renderAll();
+        }
+
+        function applySolidColor(hex, reRenderLeft = true) {
+            const look = currentLook();
+            const target = isFullDressLook(look) ? 'top' : state.colorTarget;
+            if (target === 'top') {
+                look.topColor = hex;
+                look.topMixA = hex;
+                look.topMixRatio = 0;
+            } else {
+                look.bottomColor = hex;
+                look.bottomMixA = hex;
+                look.bottomMixRatio = 0;
+            }
+            look.saved = false;
+            renderMannequinWindow();
+            if (reRenderLeft) renderLeftWindow();
+        }
+
+        function updateMixer(part, val) {
+            const look = currentLook();
+            const target = isFullDressLook(look) ? 'top' : state.colorTarget;
+
+            if (target === 'top') {
+                if (part === 'A') look.topMixA = val;
+                if (part === 'B') look.topMixB = val;
+                if (part === 'ratio') look.topMixRatio = Number(val);
+                look.topColor = mixHexColors(look.topMixA, look.topMixB, look.topMixRatio);
+            } else {
+                if (part === 'A') look.bottomMixA = val;
+                if (part === 'B') look.bottomMixB = val;
+                if (part === 'ratio') look.bottomMixRatio = Number(val);
+                look.bottomColor = mixHexColors(look.bottomMixA, look.bottomMixB, look.bottomMixRatio);
+            }
+            look.saved = false;
+            renderMannequinWindow();
+            renderLeftWindow();
+        }
+
+        function chooseAccessory(cat, id) {
+            const look = currentLook();
+            look.acc[cat] = id;
+            look.saved = false;
+            beep(880, 'triangle', 0.09);
+            renderAll();
+        }
+
+        function setAccColor(hex) {
+            const look = currentLook();
+            look.accColor = hex;
+            look.saved = false;
+            renderMannequinWindow();
+        }
+
+        document.getElementById('lookTitleInput').addEventListener('input', (e) => {
+            currentLook().name = e.target.value;
+        });
+
+        function selectLookSlot(idx) {
+            state.activeLook = idx;
+            state.stage = 1;
+            beep(640, 'sine', 0.09);
+            renderAll();
+        }
+
+        function saveCurrentLook() {
+            const look = currentLook();
+            if (!look.cutNodes.every(Boolean)) {
+                look.cutNodes = [true, true, true, true];
+            }
+            look.saved = true;
+            soundChord();
+            renderAll();
+
+            const savedCount = state.looks.filter(l => l.saved).length;
+            if (savedCount < 3) {
+                const nextPending = state.looks.findIndex(l => !l.saved);
+                if (nextPending !== -1) {
+                    showToast(`💖 ¡${look.name} guardado! Pasando al Look #${nextPending + 1}...`);
+                    setTimeout(() => selectLookSlot(nextPending), 750);
+                }
+            } else {
+                showToast('🌟 ¡Colección lista! Pulsa "¡PASARELA FINAL!" arriba.');
+            }
+        }
+
+        document.getElementById('btnAddLook').addEventListener('click', () => {
+            if (state.looks.length >= 6) {
+                showToast('✨ ¡Máximo 6 conjuntos en la colección!');
+                return;
+            }
+            const n = state.looks.length + 1;
+            state.looks.push(createLook(n, `Icono Y2K #${n}`));
+            state.activeLook = state.looks.length - 1;
+            state.stage = 1;
+            soundChord();
+            renderAll();
+            showToast(`➕ ¡Conjunto #${n} añadido!`);
+        });
+
+        document.getElementById('btnAudio').addEventListener('click', (e) => {
+            state.audioOn = !state.audioOn;
+            e.target.textContent = state.audioOn ? '🔊 Audio: ON' : '🔇 Audio: OFF';
+            if (state.audioOn) beep(880, 'sine', 0.1);
+        });
+
+        function showToast(text) {
+            const el = document.getElementById('toastPopup');
+            el.textContent = text;
+            el.classList.add('show');
+            clearTimeout(window._toastTimer);
+            window._toastTimer = setTimeout(() => el.classList.remove('show'), 2700);
+        }
+
+        /* ====================================================================
+           9. PASARELA FINAL (RUNWAY SHOW)
+           ==================================================================== */
+        let rwAutoTimer = null;
+        let rwFlashTimer = null;
+        let rwBeatTimer = null;
+
+        document.getElementById('btnStartRunway').addEventListener('click', () => {
+            const ready = state.looks.filter(l => l.saved);
+            if (ready.length < 3) {
+                showToast('⚠️ Guarda al menos 3 conjuntos antes de desfilar.');
+                return;
+            }
+            state.runwayIdx = 0;
+            state.runwayAuto = true;
+            document.getElementById('btnRwPause').textContent = '⏸️ Pausar';
+            document.getElementById('runwayOverlay').classList.add('active');
+            renderRunwayLook();
+            startRunwayShow();
+            soundChord();
+        });
+
+        function renderRunwayLook() {
+            const ready = state.looks.filter(l => l.saved);
+            const look = ready[state.runwayIdx];
+            const pts = computeScore(look);
+
+            const holder = document.getElementById('rwModelContainer');
+            holder.style.opacity = '0';
+            holder.style.transform = 'scale(0.75) translateY(-25px)';
+
+            setTimeout(() => {
+                holder.innerHTML = `<div style="width:255px; height:390px;">${renderModelSVG(look, 'rw_m')}</div>`;
+                holder.style.opacity = '1';
+                holder.style.transform = 'scale(1.08) translateY(0px)';
+            }, 140);
+
+            document.getElementById('rwLookNum').textContent = `MODELO ${state.runwayIdx + 1} DE ${ready.length}`;
+            document.getElementById('rwLookTitle').textContent = look.name;
+
+            const topObj = PATTERNS.tops.find(t => t.id === look.topId);
+            const botObj = PATTERNS.bottoms.find(b => b.id === look.bottomId);
+            const desc = isFullDressLook(look) ? botObj.name : `${topObj.name} + ${botObj.name}`;
+            document.getElementById('rwLookDesc').textContent = desc;
+            document.getElementById('rwLookScore').textContent = `Puntuación: ${pts} / 100 💖`;
+
+            const total = ready.reduce((acc, item) => acc + computeScore(item), 0);
+            document.getElementById('rwTotalPoints').textContent = `COLECCIÓN: ${total} PTS`;
+
+            const quotes = [
+                `"¡OMG! Ese patronaje de ${desc} es pura fantasía del 2000. ¡10/10!"`,
+                `"¡Las curvas del figurín, la mezcla de color y el bolso XL son icónicos!"`,
+                `"¡Los flashes no paran en la pasarela! Una colección Y2K inolvidable."`
+            ];
+            document.getElementById('rwJudgeQuote').textContent = quotes[state.runwayIdx % quotes.length];
+        }
+
+        function stepRunway(dir) {
+            const ready = state.looks.filter(l => l.saved);
+            state.runwayIdx = (state.runwayIdx + dir + ready.length) % ready.length;
+            beep(840, 'triangle', 0.12);
+            renderRunwayLook();
+        }
+
+        function toggleRunwayAuto() {
+            state.runwayAuto = !state.runwayAuto;
+            document.getElementById('btnRwPause').textContent = state.runwayAuto ? '⏸️ Pausar' : '▶️ Reanudar';
+            if (state.runwayAuto) {
+                rwAutoTimer = setInterval(() => stepRunway(1), 4200);
+            } else {
+                clearInterval(rwAutoTimer);
+            }
+        }
+
+        function startRunwayShow() {
+            stopRunwayShow();
+            const stage = document.getElementById('catwalkStage');
+            soundRunwayGroove();
+            rwBeatTimer = setInterval(soundRunwayGroove, 1900);
+
+            rwFlashTimer = setInterval(() => {
+                const f = document.createElement('div');
+                f.className = 'paparazzi-flash';
+                f.style.left = `${10 + Math.random() * 80}%`;
+                f.style.top = `${22 + Math.random() * 58}%`;
+                stage.appendChild(f);
+                setTimeout(() => f.remove(), 460);
+            }, 520);
+
+            if (state.runwayAuto) {
+                rwAutoTimer = setInterval(() => stepRunway(1), 4200);
+            }
+        }
+
+        function stopRunwayShow() {
+            clearInterval(rwAutoTimer);
+            clearInterval(rwFlashTimer);
+            clearInterval(rwBeatTimer);
+        }
+
+        function closeRunway() {
+            stopRunwayShow();
+            document.getElementById('runwayOverlay').classList.remove('active');
+        }
+
+        function resetCollection() {
+            stopRunwayShow();
+            document.getElementById('runwayOverlay').classList.remove('active');
+            state.looks = [
+                createLook(1, 'Diva Cyber Pop'),
+                createLook(2, 'Icono Millennium'),
+                createLook(3, 'Estrella Club 2000')
+            ];
+            state.activeLook = 0;
+            state.stage = 1;
+            renderAll();
+            showToast('🔄 ¡Taller reiniciado! Configura el aspecto y diseña tu colección.');
+        }
+
+        window.onload = function() {
+            renderAll();
+        };
+    </script>
+</body>
+</html>
